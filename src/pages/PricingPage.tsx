@@ -1,6 +1,6 @@
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { Check, Sparkles, ArrowRight } from 'lucide-react';
+import { Check, Sparkles, ArrowRight, Layers, Zap, HardDrive, Plug, Workflow, MessageSquare } from 'lucide-react';
 import CalendlyBtn from '../components/sections/CalendlyBtn';
 import { PricingTiers } from '../utils/constants';
 
@@ -165,7 +165,7 @@ const PricingPage: React.FC = () => {
                 Schedule a conversation to discuss your AI strategy, security requirements, and implementation timeline.
               </p>
               <p className="font-sans text-base text-primary-light max-w-3xl mx-auto leading-relaxed mb-8">
-                Or if you're just exploring AI on your own, start small with our <Link to="/plans-and-enterprise-options/individual-starter-plans" className="text-accent font-semibold hover:underline">Free & Personal Plans</Link>.
+                Or if you're just exploring AI on your own, start small with our <Link to="/plans-and-enterprise-options/individual-starter-plans" className="text-accent font-semibold hover:underline">Personal Plan</Link>.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row flex-wrap gap-4 justify-center">
@@ -177,7 +177,7 @@ const PricingPage: React.FC = () => {
                 to="/plans-and-enterprise-options/individual-starter-plans"
                 className="inline-flex items-center justify-center gap-2 px-8 py-3 bg-white text-primary border-2 border-primary rounded-lg font-semibold hover:bg-primary hover:text-white transition-all shadow-md hover:shadow-lg"
               >
-                Try it Free or Purchase a Starter Plan
+                Purchase a Starter Plan
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
                 </svg>
@@ -188,108 +188,113 @@ const PricingPage: React.FC = () => {
 
       ) : (
         /* Individual Starter Plans View */
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
-            {/* Free Plan */}
-            <div className="bg-white rounded-2xl shadow-md border border-gray-100 overflow-hidden hover:shadow-xl transition-all flex flex-col">
-              <div className="p-8 flex flex-col flex-grow">
-                <h2 className="font-heading text-2xl md:text-3xl font-normal text-primary mb-4">Free Plan</h2>
-                <div className="mb-6">
-                  <div className="flex items-baseline gap-2">
-                    <span className="font-heading text-5xl font-normal text-accent">$0</span>
-                    <span className="font-sans text-base text-primary-light">/month</span>
+        <div className="bg-gradient-to-b from-accent2-lightest to-white">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+            <div className="grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-14 items-start">
+              {/* Personal Plan card */}
+              <div className="lg:col-span-2 lg:sticky lg:top-28">
+                <div className="rounded-2xl overflow-hidden shadow-2xl shadow-accent/20 border border-accent/30 bg-white">
+                  {/* Gold brand bar */}
+                  <div className="h-1.5 bg-gradient-to-r from-accent-dark via-accent to-accent-light"></div>
+                  <div className="p-8 sm:p-10">
+                    <span className="inline-block font-sans text-xs font-semibold uppercase tracking-widest text-accent-dark bg-accent/10 rounded-full px-3 py-1 mb-5">
+                      Personal Plan
+                    </span>
+                    <div className="flex items-baseline gap-2">
+                      <span className="font-heading text-6xl font-normal text-primary">$15</span>
+                      <span className="font-sans text-base text-primary-light">/month per seat</span>
+                    </div>
+                    <p className="font-sans text-sm text-primary-light mt-2">
+                      Billed annually &middot; $18/month if month-to-month
+                    </p>
+                    <p className="font-sans text-base text-primary-light leading-relaxed mt-6 pb-6 border-b border-gray-100">
+                      Best for individual professionals and creators who want every leading AI model in one place.
+                    </p>
+                    <a
+                      href={PURCHASE_LICENSE_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-6 w-full inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent-dark text-white font-semibold py-4 px-6 rounded-lg transition-colors shadow-md hover:shadow-lg"
+                    >
+                      Purchase Starter Plan
+                      <ArrowRight className="w-4 h-4" />
+                    </a>
+                    <p className="font-sans text-sm text-primary-light text-center mt-4">
+                      Have questions?{' '}
+                      <CalendlyBtn
+                        text="Talk to an advisor"
+                        className="text-accent-dark font-semibold hover:underline"
+                      />
+                    </p>
                   </div>
                 </div>
-                <p className="font-sans text-base text-primary-light mb-6 leading-relaxed">
-                  Best for exploring AI capabilities and learning the basics.
+              </div>
+
+              {/* What's included */}
+              <div className="lg:col-span-3">
+                <h2 className="font-heading text-3xl md:text-4xl font-normal text-primary mb-3">
+                  Everything included
+                </h2>
+                <p className="font-sans text-base md:text-lg text-primary-light leading-relaxed mb-8 max-w-2xl">
+                  One subscription gives you the leading AI models and the tools to put them to work.
                 </p>
-                <ul className="space-y-2.5 mb-8">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {[
-                    'Over 75+ LLMs',
-                    '500k tokens/mo/seat',
-                    '2GB storage',
-                    'Unlimited agents',
-                    'Analytics & reporting',
-                    'Microsoft integration'
-                  ].map((feature, index) => (
-                    <li key={index} className="flex items-start gap-2.5">
-                      <Check className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
-                      <span className="font-sans text-base text-primary-light leading-relaxed">{feature}</span>
-                    </li>
+                    { icon: Layers, title: 'Over 75+ LLMs', text: 'Pick the model that fits the task and switch anytime, with no extra subscriptions.' },
+                    { icon: Zap, title: '8M tokens per month', text: 'A generous monthly allowance for everyday research, writing, and analysis.' },
+                    { icon: HardDrive, title: '10GB storage', text: 'Keep your files and knowledge in one place, ready to use with any model.' },
+                    { icon: Plug, title: 'All integrations', text: 'Connect AI to the tools you already work in.' },
+                    { icon: Workflow, title: 'Workflows & APIs', text: 'Automate repeat work and build AI into your own processes.' },
+                    { icon: MessageSquare, title: 'Unlimited chat history', text: 'Pick up any conversation right where you left off.' },
+                  ].map(({ icon: Icon, title, text }) => (
+                    <div key={title} className="bg-white rounded-xl border border-gray-100 p-5 shadow-sm hover:shadow-md hover:border-accent/30 transition-all">
+                      <div className="w-10 h-10 bg-accent/10 rounded-lg flex items-center justify-center mb-3">
+                        <Icon className="w-5 h-5 text-accent-dark" />
+                      </div>
+                      <h3 className="font-sans text-base font-semibold text-primary mb-1">{title}</h3>
+                      <p className="font-sans text-sm text-primary-light leading-relaxed">{text}</p>
+                    </div>
                   ))}
-                </ul>
-                <div className="mt-auto">
-                  <a
-                    href={PURCHASE_LICENSE_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-full inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent-dark text-white font-semibold py-3 px-6 rounded-lg transition-colors shadow-md hover:shadow-lg"
-                  >
-                    Try it Free
-                    <ArrowRight className="w-4 h-4" />
-                  </a>
                 </div>
               </div>
             </div>
 
-            {/* Personal Plan */}
-            <div className="bg-white rounded-2xl shadow-md border border-gray-100 overflow-hidden hover:shadow-xl transition-all flex flex-col">
-              <div className="p-8 flex flex-col flex-grow">
-                <h2 className="font-heading text-2xl md:text-3xl font-normal text-primary mb-4">Personal Plan</h2>
-                <div className="mb-6">
-                  <div className="flex items-baseline gap-2">
-                    <span className="font-heading text-5xl font-normal text-accent">$15</span>
-                    <span className="font-sans text-base text-primary-light">/month per seat</span>
-                  </div>
-                  <p className="font-sans text-sm text-primary-light mt-1">Annual billing ($18 month-to-month)</p>
+            {/* Upgrade Section */}
+            <div className="relative mt-20 rounded-2xl overflow-hidden bg-gradient-to-br from-primary via-primary-light to-primary-dark">
+              <div className="absolute inset-0 opacity-10">
+                <div className="absolute -top-10 right-10 w-72 h-72 bg-accent rounded-full blur-3xl"></div>
+              </div>
+              <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-10 p-8 sm:p-12 items-center">
+                <div>
+                  <h2 className="font-heading text-3xl md:text-4xl font-normal text-white mb-4">
+                    Ready to Scale?
+                  </h2>
+                  <p className="font-sans text-base md:text-lg text-white/90 leading-relaxed mb-8">
+                    Move to our Enterprise Plan <strong className="text-accent">($30/seat/month)</strong> and
+                    gain governance, compliance, advanced analytics, and enterprise-grade support, without
+                    losing your work or data.
+                  </p>
+                  <CalendlyBtn
+                    text="Talk to an Advisor"
+                    className="inline-flex items-center justify-center px-8 py-3 bg-accent text-white rounded-lg font-semibold hover:bg-accent-dark transition-all shadow-md hover:shadow-lg"
+                  />
                 </div>
-                <p className="font-sans text-base text-primary-light mb-6 leading-relaxed">
-                  Best for individual professionals and creators.
-                </p>
-                <ul className="space-y-2.5 mb-8">
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {[
-                    'Over 75+ LLMs',
-                    '8m tokens/mo/seat',
-                    '10GB storage',
-                    'All integrations',
-                    'Workflows & APIs',
-                    'Unlimited chat history'
-                  ].map((feature, index) => (
-                    <li key={index} className="flex items-start gap-2.5">
-                      <Check className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
-                      <span className="font-sans text-base text-primary-light leading-relaxed">{feature}</span>
+                    'Governance features',
+                    'User permissions',
+                    'Compliance tools',
+                    'Advanced analytics',
+                    '22M tokens/mo/seat',
+                    '20GB storage',
+                  ].map((item) => (
+                    <li key={item} className="flex items-center gap-3 bg-white/5 border border-white/10 rounded-lg px-4 py-3">
+                      <Check className="w-5 h-5 text-accent flex-shrink-0" />
+                      <span className="font-sans text-sm sm:text-base text-white/90">{item}</span>
                     </li>
                   ))}
                 </ul>
-                <div className="mt-auto">
-                  <a
-                    href={PURCHASE_LICENSE_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-full inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent-dark text-white font-semibold py-3 px-6 rounded-lg transition-colors shadow-md hover:shadow-lg"
-                  >
-                    Purchase Starter Plan
-                    <ArrowRight className="w-4 h-4" />
-                  </a>
-                </div>
               </div>
-            </div>
-          </div>
-
-          {/* Upgrade Section */}
-          <div className="bg-gradient-to-br from-accent2-lightest to-white rounded-2xl p-12 text-center border border-gray-100 mb-16">
-            <h2 className="font-heading text-3xl md:text-4xl font-normal text-primary mb-6">
-              Ready to Scale?
-            </h2>
-            <p className="font-sans text-base text-primary-light mb-8 max-w-3xl mx-auto leading-relaxed">
-              Move to our Enterprise Plan <strong className="text-accent text-xl">($30/seat/month)</strong> and gain governance, 
-              compliance, advanced analytics, and enterprise-grade support, without losing your work or data.
-            </p>
-            <div className="flex flex-col sm:flex-row flex-wrap gap-4 justify-center">
-              <CalendlyBtn
-                text="Talk to an Advisor"
-                className="inline-flex items-center justify-center px-8 py-3 bg-accent text-white rounded-lg font-semibold hover:bg-accent-dark transition-all shadow-md hover:shadow-lg"
-              />
             </div>
           </div>
         </div>

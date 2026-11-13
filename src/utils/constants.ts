@@ -228,7 +228,7 @@ export const ABOUT: About[] = [
       price: '$0',
       period: '/mo/seat',
       keywords: 'starter, pricing, free, cost',
-      note: 'Best for exploring AI capabilities and learning the basics',
+      note: 'Best for individual professionals and creators',
       features: [
         'Over 75+ LLMs',
         '500k tokens/mo/seat',

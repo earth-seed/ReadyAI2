@@ -31,7 +31,7 @@ const SearchResults: React.FC = () => {
         description: industry.description,
         path: `/industry/${industry.id}`,
       })),
-      ...PricingTiers.map(tier => ({
+      ...PricingTiers.filter(tier => tier.id !== 'free').map(tier => ({
         type: 'solution' as const,
         title: tier.name,
         description: `${tier.features.join(', ') + tier.keywords}`,
