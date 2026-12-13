@@ -443,7 +443,7 @@ const AboutPage: React.FC = () => {
                 <div className="lg:col-span-2 relative">
                   <img
                     src="/assets/images/readyai-susan-tweedy.jpg"
-                    alt="Susan Tweedy - Mid-Market Strategic Advisor, ReadyAI"
+                    alt="Susan Tweedy - Sr Consulting Partner, ReadyAI"
                     className="w-full h-full object-cover min-h-[250px] sm:min-h-[300px]"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
@@ -459,13 +459,46 @@ const AboutPage: React.FC = () => {
 
                   <div className="space-y-4">
                     <p className="font-sans text-gray-700 text-sm sm:text-base md:text-lg leading-relaxed">
-                      Susan Tweedy brings the perspective of a former bank CIO and consulting Partner to ReadyAI. She helps mid-market executives decide where AI can create value, what their organizations are ready to support, and how to sustain impact.
+                      Susan Tweedy, Sr Consulting Partner at ReadyAI.dev, brings the perspective of a former bank CIO to the organization. She advises executives where AI can create value, assess organizational readiness, and sustain results.
                     </p>
                     <p className="font-sans text-gray-700 text-sm sm:text-base md:text-lg leading-relaxed">
-                      Mid-market companies face enterprise-level AI expectations with tighter budgets, leaner teams, and little margin for error. Accelerating AI adoption requires more than technology. It demands organizational alignment, readiness, discipline, and a commitment to change.
+                      AI adoption requires more than technology; it demands alignment, readiness, discipline, and change leadership.
                     </p>
                     <p className="font-sans text-gray-700 text-sm sm:text-base md:text-lg leading-relaxed">
-                      Organizational transformation is one of Susan&rsquo;s greatest strengths. For more than 25 years, she has guided companies through business and technology change, drawing on a career that began as a CPA and expanded into Big 4 consulting and executive leadership. Her financial foundation and consulting experience sharpened her ability to recognize where people, processes, technology, and leadership decisions create friction. Today, she uses that perspective to challenge conventional thinking, establish priorities, and drive meaningful business impact.
+                      For more than 25 years, Susan has led companies through business and technology change, drawing on a career that began as a CPA and expanded into Big 4 consulting and executive leadership. Her financial and strategic background helps her identify opportunities across people, process, technology, and leadership decisions, then turn that insight into action.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Ajit Narang */}
+            <div className="bg-white rounded-2xl shadow-2xl overflow-hidden mt-8">
+              <div className="grid lg:grid-cols-5 gap-0">
+                {/* Image Section */}
+                <div className="lg:col-span-2 relative">
+                  <img
+                    src="/assets/images/readyai-ajit-narang.jpg"
+                    alt="Ajit Narang - Principal Legal &amp; Compliance Advisor, ReadyAI"
+                    className="w-full h-full object-cover object-top min-h-[250px] sm:min-h-[300px]"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+                </div>
+
+                {/* Bio Info */}
+                <div className="lg:col-span-3 p-5 sm:p-6 md:p-8">
+                  <div className="mb-4">
+                    <h3 className="font-heading text-2xl sm:text-3xl md:text-4xl font-medium text-primary">
+                      Ajit Narang
+                    </h3>
+                  </div>
+
+                  <div className="space-y-4">
+                    <p className="font-sans text-gray-700 text-sm sm:text-base md:text-lg leading-relaxed">
+                      Ajit Narang serves as Principal Legal &amp; Compliance Advisor at ReadyAI, bringing more than two decades of senior legal, regulatory, and compliance leadership to organizations navigating AI adoption. Having spent his career inside complex, heavily regulated enterprises, he understands firsthand how leadership teams manage risk, protect confidentiality, and implement new technology under scrutiny.
+                    </p>
+                    <p className="font-sans text-gray-700 text-sm sm:text-base md:text-lg leading-relaxed">
+                      Most recently Vice President and Associate General Counsel for Solventum&rsquo;s $5 billion MedSurg segment following its spin-off from 3M, Ajit previously held senior legal roles across multiple divisions at Medtronic, overseeing litigation, intellectual property, healthcare compliance, and strategic transactions. With that perspective, he helps ReadyAI clients move from cautious exploration to structured, defensible AI deployment that delivers operational value without compromising governance or risk standards.
                     </p>
                   </div>
                 </div>
