@@ -102,7 +102,7 @@ const Banner3Section = () => {
   const Icon = currentTab.icon;
 
   return (
-    <div className="bg-white py-12 sm:py-16 md:py-24 px-4 sm:px-6 md:px-8">
+    <div className="bg-accent2-lightest py-12 sm:py-16 md:py-24 px-4 sm:px-6 md:px-8">
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-8 sm:mb-12">

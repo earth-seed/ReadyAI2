@@ -11,7 +11,6 @@ import SearchResults from './pages/SearchResults';
 import TermsOfService from './pages/TermsOfService';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import GdprPolicy from './pages/GdprPolicy';
-import PricingPage from './pages/PricingPage';
 import ResourcesPage from './pages/ResourcesPage';
 import BlogPage from './pages/BlogPage';
 import FAQPage from './pages/FaqPage';
@@ -25,6 +24,7 @@ import AnnouncementsPage from './pages/AnnouncementsPage';
 import OcbjAnnouncementPage from './pages/OcbjAnnouncementPage';
 import ArticlePreview from './pages/ArticlePreview';
 import AboutPage from './pages/AboutPage';
+import LeadershipPage from './pages/LeadershipPage';
 import ReferralsPage from './pages/ReferralsPage';
 import AdminPage from './pages/AdminPage';
 import VideosPage from './pages/VideosPage';
@@ -74,8 +74,8 @@ function App() {
             <Route path="/terms-of-service" element={<TermsOfService />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
             <Route path="/gdpr" element={<GdprPolicy />} />   
-            <Route path="/plans-and-enterprise-options" element={<PricingPage />} />             
-            <Route path="/plans-and-enterprise-options/:tierId" element={<PricingPage />} />         
+            <Route path="/plans-and-enterprise-options" element={<Navigate to="/contact" replace />} />             
+            <Route path="/plans-and-enterprise-options/:tierId" element={<Navigate to="/contact" replace />} />         
             <Route path="/resources" element={<ResourcesPage />} />
             <Route path="/blog" element={<BlogPage />} />
             <Route path="/faq" element={<FAQPage />} />
@@ -106,7 +106,9 @@ function App() {
             <Route path="/videos" element={<VideosPage />} />
             <Route path="/videos/:videoId" element={<VideosPage />} />
             <Route path="/preview" element={<ArticlePreview />} />
-            <Route path="/about-us" element={<AboutPage />} />   
+            <Route path="/about-us" element={<AboutPage />} />
+            <Route path="/about-us/leadership" element={<LeadershipPage />} />
+            <Route path="/leadership" element={<Navigate to="/about-us/leadership" replace />} />   
             <Route path="/referral/:referralCode" element={<ReferralsPage />} />   
             <Route path="/admin" element={<AdminPage />} />   
             <Route path="/version" element={<Version />} />

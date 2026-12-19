@@ -33,7 +33,7 @@ const Banner1Section = () => {
 
   return (
     <SlideAnimator direction="up">
-      <div className="bg-accent2-lightest pt-16 sm:pt-20 md:pt-28 pb-12 sm:pb-16 md:pb-20 px-4 sm:px-6 md:px-8">
+      <div className="bg-white pt-16 sm:pt-20 md:pt-28 pb-12 sm:pb-16 md:pb-20 px-4 sm:px-6 md:px-8">
         <div className="max-w-7xl mx-auto">
           {/* Section Header */}
           <div className="text-center mb-12 sm:mb-16">

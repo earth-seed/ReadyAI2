@@ -270,20 +270,6 @@ export const NAVIGATION: NavItem[] = [
     })),
   },
   {
-    name: 'Pricing and Plans',
-    path: '/plans-and-enterprise-options',
-    submenu: [
-      {
-        name: 'Enterprise Options',
-        path: '/plans-and-enterprise-options',
-      },
-      {
-        name: 'Individual Plans',
-        path: '/plans-and-enterprise-options/individual-starter-plans',
-      }
-    ],
-  },
-  {
     name: 'FAQ',
     path: '/faq'
   },
@@ -308,6 +294,16 @@ export const NAVIGATION: NavItem[] = [
   {
     name: 'About',
     path: '/about-us',
+    submenu: [
+      {
+        name: 'About ReadyAI',
+        path: '/about-us',
+      },
+      {
+        name: 'Leadership',
+        path: '/about-us/leadership',
+      },
+    ],
   }
   // {
   //   name: 'Resources',

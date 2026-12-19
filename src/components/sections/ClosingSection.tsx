@@ -5,7 +5,7 @@ import SlideAnimator from '../../utils/SlideAnimator';
 const ClosingSection: React.FC = () => {
   return (
     <SlideAnimator direction="up">
-      <section className="relative bg-accent2-lightest py-16 md:py-20 px-8 overflow-hidden border-t border-b border-accent/10">
+      <section className="relative bg-white py-16 md:py-20 px-8 overflow-hidden border-t border-b border-accent/10">
         <div className="max-w-5xl mx-auto text-center space-y-6">
           <motion.p
             initial={{ opacity: 0, y: 20 }}

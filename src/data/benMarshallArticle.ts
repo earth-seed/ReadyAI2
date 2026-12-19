@@ -13,7 +13,7 @@ export const BEN_MARSHALL_ARTICLE_HTML = `
 
 <h3 class="font-sans text-lg font-semibold text-primary mt-6 mb-2">ReadyAI.dev Cost Reframe</h3>
 <p class="font-sans text-gray-700 leading-relaxed mb-4">As a consulting partner and expert in AI leadership, ReadyAI.dev changes the cost model for enterprise AI usage. Instead of paying for and managing multiple AI subscriptions per employee.</p>
-<p class="font-sans text-gray-700 leading-relaxed mb-4">Delivered through a globally recognized, multi‑billion‑dollar cybersecurity platform partner, ReadyAI.dev provides access to multiple leading AI engines through a single enterprise subscription priced at $30 per user per month. This replaces fragmented AI spend with a predictable, centralized cost structure.</p>
+<p class="font-sans text-gray-700 leading-relaxed mb-4">Delivered through a globally recognized, multi‑billion‑dollar cybersecurity platform partner, ReadyAI.dev provides access to multiple leading AI engines through a single enterprise subscription. This replaces fragmented AI spend with a predictable, centralized cost structure.</p>
 
 <h3 class="font-sans text-lg font-semibold text-primary mt-6 mb-2">AI Cost Comparison: Current State vs ReadyAI.dev</h3>
 <table class="w-full border-collapse border border-gray-200 my-6 font-sans text-sm">
@@ -26,7 +26,6 @@ export const BEN_MARSHALL_ARTICLE_HTML = `
   </thead>
   <tbody>
     <tr><td class="border border-gray-200 p-3">AI Tools per User</td><td class="border border-gray-200 p-3">4–5 individual subscriptions</td><td class="border border-gray-200 p-3">Single enterprise platform</td></tr>
-    <tr class="bg-gray-50"><td class="border border-gray-200 p-3">Monthly Cost per User</td><td class="border border-gray-200 p-3">$100+ per user, per month</td><td class="border border-gray-200 p-3">$30 per user, per month</td></tr>
     <tr><td class="border border-gray-200 p-3">Billing Model</td><td class="border border-gray-200 p-3">Multiple vendors and invoices</td><td class="border border-gray-200 p-3">One bill, one vendor</td></tr>
     <tr class="bg-gray-50"><td class="border border-gray-200 p-3">User Management</td><td class="border border-gray-200 p-3">Individual accounts</td><td class="border border-gray-200 p-3">Centralized provisioning</td></tr>
     <tr><td class="border border-gray-200 p-3">Offboarding Risk</td><td class="border border-gray-200 p-3">Subscriptions persist after exit</td><td class="border border-gray-200 p-3">Access removed instantly</td></tr>

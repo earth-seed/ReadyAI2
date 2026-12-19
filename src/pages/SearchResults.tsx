@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowRight, Search, FileText, Building } from 'lucide-react';
-import { SOLUTIONS, INDUSTRIES, PricingTiers, Services, LEGAL } from '../utils/constants';
+import { SOLUTIONS, INDUSTRIES, LEGAL } from '../utils/constants';
 
 interface SearchResult {
   type: 'solution' | 'industry';
@@ -30,18 +30,6 @@ const SearchResults: React.FC = () => {
         title: industry.name,
         description: industry.description,
         path: `/industry/${industry.id}`,
-      })),
-      ...PricingTiers.filter(tier => tier.id !== 'free').map(tier => ({
-        type: 'solution' as const,
-        title: tier.name,
-        description: `${tier.features.join(', ') + tier.keywords}`,
-        path: '/pricing',
-      })),
-      ...Services.map(service => ({
-        type: 'solution' as const,
-        title: service.name,
-        description: service.name,
-        path: '/pricing',
       })),
       ...LEGAL.map(legal => ({
         type: 'solution' as const,

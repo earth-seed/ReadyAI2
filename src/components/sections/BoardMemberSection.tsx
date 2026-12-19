@@ -88,7 +88,7 @@ const BoardMemberSection: React.FC = () => {
                     Listen to His New Podcast
                   </Link>
                   <Link
-                    to="/about-us#leadership"
+                    to="/about-us/leadership"
                     className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-primary text-white rounded-lg font-sans font-semibold hover:bg-primary-dark transition-all shadow-md hover:shadow-lg"
                   >
                     Meet Our Leadership

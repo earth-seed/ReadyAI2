@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ChevronDown, Cpu, Shield, Zap, DollarSign, Rocket } from 'lucide-react';
+import { ChevronDown, Cpu, Shield, Zap, Rocket } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import CalendlyBtn from '../components/sections/CalendlyBtn';
 
@@ -85,17 +85,6 @@ const faqCategories: FAQCategory[] = [
         question: 'What\'s included in your AI Strategy Consulting?',
         answer:
           "ReadyAI.dev supports organizations across the full lifecycle of internal AI adoption by enabling access to a proven enterprise AI platform and helping leadership teams apply it effectively.\n\nThis includes support for early-stage strategy and pilot definition, platform onboarding, and alignment across leadership, risk, and compliance functions to ensure internal AI adoption remains structured, governed, and scalable.\n\nReadyAI.dev focuses on platform-led adoption. The emphasis is on clarity, governance, and continuity, ensuring organizations can move from planning to rollout using a consistent enterprise AI foundation.",
-      },
-    ],
-  },
-  {
-    name: 'Pricing',
-    icon: <DollarSign className="w-5 h-5" />,
-    faqs: [
-      {
-        question: 'How is the platform priced?',
-        answer:
-          'Our pricing is simple and transparent: $30 per user per month. That includes unlimited LLM access under one governance framework. Pricing scales with your organization\'s needs, not your usage, so you can plan confidently as you grow.',
       },
     ],
   },

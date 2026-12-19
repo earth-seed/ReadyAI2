@@ -11,10 +11,10 @@ const HeroSection: React.FC = () => {
       </div>
       
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="pt-20 pb-8 sm:pt-24 sm:pb-10 md:pt-32 md:pb-14">
+        <div className="pt-16 pb-12 sm:pt-20 sm:pb-14 md:pt-24 md:pb-20">
           <div className="grid xl:grid-cols-2 gap-16 items-center">
             {/* Left side - Text content */}
-            <div className="max-w-2xl pt-8 md:pt-12 mx-auto xl:mx-0">
+            <div className="max-w-2xl pt-8 mx-auto xl:mx-0">
               <h1 className="font-heading text-3xl xs:text-4xl sm:text-5xl md:text-6xl font-normal tracking-tight text-primary leading-[1.1] mb-6 animate-fade-in-up">
                 <span className="block">Tame AI Sprawl.</span>
                 <span className="block">Find it.</span>
@@ -46,20 +46,6 @@ const HeroSection: React.FC = () => {
               {/* Platform certifications — enterprise trust signal */}
               <CertificationBadges size="sm" className="justify-start mb-10 animate-fade-in-up-delay-2" />
               
-              <div className="mb-8 sm:mb-10 animate-fade-in-up-delay-2"> 
-                <a
-                  href="https://meetings-na2.hubspot.com/carol-eastman"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 bg-accent text-white px-6 py-3 sm:px-8 sm:py-3.5 rounded-lg shadow-md hover:bg-accent-dark hover:shadow-lg transition-all duration-200 text-sm sm:text-base font-semibold w-full sm:w-auto"
-                >
-                  <span>Book a Demo</span>
-                  <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                  </svg>
-                </a>
-              </div>
-              
               {/* Trust Indicators */}
               <div className="flex flex-wrap items-center gap-4 sm:gap-6 text-xs sm:text-sm text-gray-600 animate-fade-in-up-delay-3">
                 <div className="flex items-center gap-2">
@@ -84,8 +70,8 @@ const HeroSection: React.FC = () => {
             </div>
 
             {/* Right side - Stacked layers animation */}
-            <div className="hidden xl:flex justify-center items-start pt-8">
-              <div className="relative w-[500px] h-[600px] flex items-start justify-center pt-20" style={{ perspective: '2000px', perspectiveOrigin: '50% 50%' }}>
+            <div className="hidden xl:flex justify-center items-center">
+              <div className="relative w-[500px] h-[600px] flex items-start justify-center pt-32 scale-[1.3] 2xl:scale-[1.4] origin-center" style={{ perspective: '2000px', perspectiveOrigin: '50% 50%' }}>
                 {/* Layer 1 - Bottom */}
                 <div 
                   className="absolute w-96 h-64 shadow-2xl"
