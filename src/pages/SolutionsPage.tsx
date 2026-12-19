@@ -125,15 +125,6 @@ const SolutionsPage: React.FC = () => {
                 </p>
                 
                 <div className="flex flex-col sm:flex-row gap-4">
-                  <a
-                    href="https://devs.ai/signup?ref=sales%40readyai.dev"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-accent text-white rounded-xl font-sans font-semibold hover:bg-accent-dark hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 shadow-2xl"
-                  >
-                    Explore the Platform
-                    <ArrowRight className="w-5 h-5" />
-                  </a>
                 <CalendlyBtn
                   url="https://meetings-na2.hubspot.com/carol-eastman"
                   text="Book a Leadership Conversation"

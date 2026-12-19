@@ -4,7 +4,6 @@ import { INDUSTRIES } from '../utils/constants';
 import { INDUSTRY_CONTENT } from '../data/industryContent';
 import IndustryTemplate from '../components/IndustryTemplate';
 import Button from '../components/ui/Button';
-import ROICalculator from '../components/sections/ROICalculator';
 import { 
   Landmark, 
   ShoppingBag, 
@@ -24,8 +23,7 @@ import {
   TrendingUp,
   Eye,
   Database,
-  AlertTriangle,
-  Calculator
+  AlertTriangle
 } from 'lucide-react';
 import CalendlyBtn from '../components/sections/CalendlyBtn';
 
@@ -106,57 +104,6 @@ const IndustryPage: React.FC = () => {
               })}
             </div>
             
-            <div className="mt-20">
-              <div className="bg-white rounded-2xl shadow-2xl overflow-hidden">
-                <div className="lg:grid lg:grid-cols-12 lg:gap-8 p-8 md:p-12">
-                  <div className="lg:col-span-7 mb-8 lg:mb-0">
-                    <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 mb-6">
-                      <div className="w-16 h-16 sm:w-14 sm:h-14 flex-shrink-0 rounded-full bg-gradient-to-br from-accent/10 to-accent/5 flex items-center justify-center shadow-sm">
-                        <Calculator className="w-8 h-8 sm:w-7 sm:h-7 text-accent" />
-                      </div>
-                      <h3 className="font-heading text-primary text-xl md:text-2xl font-normal">
-                        Calculate Your Potential Savings
-                      </h3>
-                    </div>
-                    
-                    <div className="space-y-4">
-                      <p className="font-sans text-primary-light text-base leading-relaxed">
-                        No matter your industry, our platform can help you <span className="font-semibold text-accent">reduce your internal AI spend</span>, while expanding AI capabilities. 
-                        Use our ROI calculator to see how much you could save by switching to ReadyAI.
-                      </p>
-                      <p className="font-sans text-primary-light text-base leading-relaxed">
-                        A fixed price of <span className="font-semibold text-accent">$30 per user per month</span> provides access to all platform features, 
-                        including unlimited AI agents, all supported LLMs, and our comprehensive management tools.
-                      </p>
-
-                      {/* Key Benefits */}
-                      <div className="pt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-                        {[
-                          'No hidden fees or usage charges',
-                          'Access to 75+ premium LLMs',
-                          'Unlimited AI agent creation',
-                          'Enterprise-grade security included'
-                        ].map((benefit, index) => (
-                          <div key={index} className="flex items-start gap-2">
-                            <svg className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                              <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
-                            </svg>
-                            <span className="font-sans text-primary-light text-sm md:text-base">{benefit}</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                  
-                  <div className="lg:col-span-5">
-                    <div className="bg-gray-50 rounded-xl p-6 border border-gray-200">
-                      <ROICalculator />
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
             {/* CTA Banner */}
             <div className="mt-16 bg-gradient-to-br from-primary via-primary-light to-primary-dark rounded-2xl p-12 md:p-16 text-center relative overflow-hidden">
               <div className="absolute top-0 left-0 w-32 h-32 bg-white/10 rounded-full blur-2xl"></div>
@@ -400,57 +347,6 @@ const IndustryPage: React.FC = () => {
             )}
 
             
-            <div className="mt-12">
-              <div className="bg-white rounded-2xl shadow-2xl overflow-hidden">
-                <div className="lg:grid lg:grid-cols-12 lg:gap-8 p-8 md:p-12">
-                  <div className="lg:col-span-7 mb-8 lg:mb-0">
-                    <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 mb-6">
-                      <div className="w-16 h-16 sm:w-14 sm:h-14 flex-shrink-0 rounded-full bg-gradient-to-br from-accent/10 to-accent/5 flex items-center justify-center shadow-sm">
-                        <Calculator className="w-8 h-8 sm:w-7 sm:h-7 text-accent" />
-                      </div>
-                      <h3 className="font-heading text-primary text-xl md:text-2xl font-normal">
-                        Calculate Your Potential Savings
-                      </h3>
-                    </div>
-                    
-                    <div className="space-y-4">
-                      <p className="font-sans text-primary-light text-base leading-relaxed">
-                        No matter your industry, our platform can help you <span className="font-semibold text-accent">reduce your internal AI spend</span>, while expanding AI capabilities. 
-                        Use our ROI calculator to see how much you could save by switching to ReadyAI.
-                      </p>
-                      <p className="font-sans text-primary-light text-base leading-relaxed">
-                        A fixed price of <span className="font-semibold text-accent">$30 per user per month</span> provides access to all platform features, 
-                        including unlimited AI agents, all supported LLMs, and our comprehensive management tools.
-                      </p>
-
-                      {/* Key Benefits */}
-                      <div className="pt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-                        {[
-                          'No hidden fees or usage charges',
-                          'Access to 75+ premium LLMs',
-                          'Unlimited AI agent creation',
-                          'Enterprise-grade security included'
-                        ].map((benefit, index) => (
-                          <div key={index} className="flex items-start gap-2">
-                            <svg className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                              <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
-                            </svg>
-                            <span className="font-sans text-primary-light text-sm md:text-base">{benefit}</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                  
-                  <div className="lg:col-span-5">
-                    <div className="bg-gray-50 rounded-xl p-6 border border-gray-200">
-                      <ROICalculator />
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
             {/* CTA Banner */}
             <div className="mt-16 bg-gradient-to-br from-primary via-primary-light to-primary-dark rounded-2xl p-12 md:p-16 text-center relative overflow-hidden">
               <div className="absolute top-0 left-0 w-32 h-32 bg-white/10 rounded-full blur-2xl"></div>

@@ -14,12 +14,7 @@ const CalendlySection: React.FC = () => {
 
       <div className="px-6 py-8">
         <div className="mb-6 flex flex-col items-center text-center">
-          <img
-            src="/assets/images/readyai-carol-eastman.jpeg"
-            alt="Carol Eastman"
-            className="h-28 w-28 rounded-full object-cover"
-          />
-          <h3 className="mt-3 font-heading text-2xl font-medium text-primary">Book a Leadership Call</h3>
+          <h3 className="font-heading text-2xl font-medium text-primary">Book a Leadership Call</h3>
           <p className="mt-2 max-w-sm font-sans text-sm leading-relaxed text-gray-600">
             Meet with our team to align on internal AI strategy, governance priorities, and practical next steps.
           </p>

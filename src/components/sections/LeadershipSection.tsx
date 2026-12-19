@@ -96,7 +96,7 @@ const LeadershipSection: React.FC = () => {
                     Book a Call with Carol
                   </a>
                   <Link 
-                    to="/about-us#leadership"
+                    to="/about-us/leadership"
                     className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-primary text-white rounded-lg font-sans font-semibold hover:bg-primary-dark transition-all shadow-lg hover:shadow-xl"
                   >
                     Learn More

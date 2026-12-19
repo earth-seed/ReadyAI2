@@ -96,14 +96,6 @@ const Header: React.FC = () => {
             >
               Book a Demo
             </a>
-            <a
-              href="https://devs.ai/signup?ref=sales%40readyai.dev"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center px-3 xl:px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm text-white bg-accent hover:bg-accent-dark focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-accent"
-            >
-              Try it Free
-            </a>
           </div>
 
           <div className="xl:hidden flex items-center">
@@ -176,14 +168,6 @@ const Header: React.FC = () => {
                 className="block text-center w-full px-4 py-2 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-primary hover:bg-primary-dark"
               >
                 Book a Demo
-              </a>
-              <a
-                href="https://devs.ai/signup?ref=sales%40readyai.dev"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block text-center w-full px-4 py-2 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-accent hover:bg-accent-dark"
-              >
-                Try it Free
               </a>
             </div>
           </div>
