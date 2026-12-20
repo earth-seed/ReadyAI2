@@ -91,7 +91,7 @@ export const LEADERS: Leader[] = [
   {
     id: 'john-de-los-reyes',
     name: <>John De Los Reyes</>,
-    title: <>Enterprise AI &amp; Go-to-Market Executive</>,
+    title: <>Vice President, Commercial Sales</>,
     image: '/assets/images/john.jpg',
     imagePosition: 'object-center',
     alt: 'John De Los Reyes',
@@ -235,15 +235,21 @@ export const LeadershipSection: React.FC = () => {
   );
 };
 
-/** About page: large portraits of the whole team, each linking to their bio */
-export const LeadershipShowcase: React.FC = () => {
+/** Large portraits of the whole team, each linking to their bio (Home and About pages) */
+export const LeadershipShowcase: React.FC<{ className?: string }> = ({ className = 'bg-white' }) => {
   const people = [
-    { id: 'carol-eastman', name: CEO.name, title: 'CEO', image: CEO.image },
-    ...LEADERS.map((leader) => ({ id: leader.id, name: leader.alt, title: leader.title, image: leader.image })),
+    { id: 'carol-eastman', name: CEO.name, title: 'CEO', image: CEO.image, imagePosition: undefined },
+    ...LEADERS.map((leader) => ({
+      id: leader.id,
+      name: leader.alt,
+      title: leader.title,
+      image: leader.image,
+      imagePosition: leader.imagePosition,
+    })),
   ];
 
   return (
-    <section className="bg-white py-16 md:py-24">
+    <section className={`${className} py-16 md:py-24`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10 md:mb-12">
           <div className="max-w-2xl">
@@ -264,25 +270,28 @@ export const LeadershipShowcase: React.FC = () => {
           </Link>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3 sm:gap-4">
+        <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-x-3 gap-y-6 sm:gap-x-4">
           {people.map((person, index) => (
             <Link
               key={person.id}
               to={`${LEADERSHIP_PATH}#${person.id}`}
-              className={`group relative rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow ${
-                index === 0 ? 'col-span-2 sm:col-span-1 aspect-[4/3] sm:aspect-[3/4]' : 'aspect-[3/4]'
-              }`}
+              className={`group block ${index === 0 ? 'col-span-2 sm:col-span-1' : ''}`}
             >
-              <img
-                src={person.image}
-                alt={person.name}
-                className="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-primary-dark/90 via-primary-dark/10 to-transparent"></div>
-              <div className="absolute bottom-0 left-0 right-0 p-3 sm:p-4">
-                <p className="font-heading text-sm sm:text-base font-medium text-white leading-tight">{person.name}</p>
-                <p className="font-sans text-xs text-accent-light mt-1 leading-snug">{person.title}</p>
+              <div
+                className={`relative rounded-xl overflow-hidden shadow-md group-hover:shadow-xl transition-shadow ${
+                  index === 0 ? 'aspect-[4/3] sm:aspect-[3/4]' : 'aspect-[3/4]'
+                }`}
+              >
+                <img
+                  src={person.image}
+                  alt={person.name}
+                  className={`absolute inset-0 w-full h-full object-cover ${person.imagePosition ?? 'object-top'} transition-transform duration-500 group-hover:scale-105`}
+                />
               </div>
+              <p className="font-heading text-sm sm:text-base font-medium text-primary leading-tight mt-3 group-hover:text-accent-dark transition-colors">
+                {person.name}
+              </p>
+              <p className="font-sans text-xs text-accent-dark mt-1 leading-snug">{person.title}</p>
             </Link>
           ))}
         </div>

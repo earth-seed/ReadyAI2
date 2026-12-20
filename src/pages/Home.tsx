@@ -1,6 +1,6 @@
 import React from 'react';
 import HeroSection from '../components/sections/HeroSection';
-import BoardMemberSection from '../components/sections/BoardMemberSection';
+import { LeadershipShowcase } from '../components/sections/AboutLeadership';
 import Banner1Section from '../components/sections/Banner1Section';
 import BannerStandalone from '../components/sections/BannerStandalone';
 import Banner3Section from '../components/sections/Banner3Section';
@@ -20,7 +20,7 @@ const Home: React.FC = () => {
   return (
     <div>
       <HeroSection />
-      <BoardMemberSection />
+      <LeadershipShowcase className="bg-accent2-lightest" />
       <Banner1Section />
       <BannerStandalone />
       <Banner3Section />
