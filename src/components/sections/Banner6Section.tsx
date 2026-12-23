@@ -122,7 +122,7 @@ export default function Banner6Section() {
                     </p>
                     <div className="pt-4 border-t border-gray-200">
                       <p className="font-sans text-gray-900 text-lg md:text-xl leading-relaxed font-semibold">
-                        That shift is enabled through an enterprise AI platform, bringing models, teams, and use cases into a governed internal AI environment, with ReadyAI.dev supporting leadership adoption and execution across the organization.
+                        That shift is a governance question before it is a technology one. ReadyAI.dev works alongside leadership to set direction, put frameworks into practice, and keep that direction current as adoption spreads. Our global team has run this play before and brings the processes and practices that turn governance into real business value.
                       </p>
                     </div>
                   </div>

@@ -97,7 +97,7 @@ export const INDUSTRY_CONTENT: IndustryContent[] = [
     governanceSection: {
       title: 'Governance First. Always.',
       content: 'Build trust, reduce risk, and innovate responsibly with transparent, compliant AI — powered by the only platform designed for enterprise-grade governance.',
-      buttonText: 'Explore your secure AI workspace',
+      buttonText: 'Meet ReadyAI',
       buttonLink: 'https://meetings-na2.hubspot.com/carol-eastman'
     },
     useCasesSection: {
@@ -179,7 +179,7 @@ export const INDUSTRY_CONTENT: IndustryContent[] = [
     governanceSection: {
       title: 'Governance First. Always.',
       content: 'Strengthen customer trust through transparent, compliant AI — powered by the only platform designed for enterprise-grade governance.',
-      buttonText: 'Explore your secure AI workspace',
+      buttonText: 'Meet ReadyAI',
       buttonLink: 'https://meetings-na2.hubspot.com/carol-eastman'
     },
     useCasesSection: {
@@ -261,7 +261,7 @@ export const INDUSTRY_CONTENT: IndustryContent[] = [
     governanceSection: {
       title: 'Governance First. Always.',
       content: 'Build trust and innovation into every layer of care — powered by the only platform designed for enterprise-grade AI governance.',
-      buttonText: 'Explore your secure AI workspace',
+      buttonText: 'Meet ReadyAI',
       buttonLink: 'https://meetings-na2.hubspot.com/carol-eastman'
     },
     useCasesSection: {
@@ -339,7 +339,7 @@ export const INDUSTRY_CONTENT: IndustryContent[] = [
     governanceSection: {
       title: 'Governance First. Always.',
       content: 'Build smarter, safer factories through transparent, compliant AI — powered by the only platform designed for enterprise-grade governance.',
-      buttonText: 'Explore your secure AI workspace',
+      buttonText: 'Meet ReadyAI',
       buttonLink: 'https://meetings-na2.hubspot.com/carol-eastman'
     },
     useCasesSection: {
@@ -417,7 +417,7 @@ export const INDUSTRY_CONTENT: IndustryContent[] = [
     governanceSection: {
       title: 'Governance First. Always.',
       content: 'Build operational resilience through transparent, compliant AI — powered by the only platform designed for enterprise-grade governance.',
-      buttonText: 'Explore your secure AI workspace',
+      buttonText: 'Meet ReadyAI',
       buttonLink: 'https://meetings-na2.hubspot.com/carol-eastman'
     },
     useCasesSection: {
@@ -494,7 +494,7 @@ export const INDUSTRY_CONTENT: IndustryContent[] = [
     governanceSection: {
       title: 'Governance First. Always.',
       content: 'Build citizen trust through transparent, compliant AI — powered by the only platform designed for enterprise-grade governance.',
-      buttonText: 'Explore your secure AI workspace',
+      buttonText: 'Meet ReadyAI',
       buttonLink: 'https://meetings-na2.hubspot.com/carol-eastman'
     },
     useCasesSection: {

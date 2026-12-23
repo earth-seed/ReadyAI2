@@ -1,77 +1,51 @@
 import React from 'react';
-import CertificationBadges from './CertificationBadges';
+import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
 
 const HeroSection: React.FC = () => {
   return (
     <div className="relative bg-white overflow-hidden">
-      {/* Subtle decorative elements */}
-      <div className="absolute inset-0" style={{ opacity: 0.03 }}>
-        <div className="absolute top-20 right-20 w-96 h-96 bg-accent rounded-full blur-3xl"></div>
-        <div className="absolute bottom-20 left-20 w-96 h-96 bg-primary rounded-full blur-3xl"></div>
-      </div>
+      {/* Background: warm glow behind the graphic */}
+      <div className="hidden xl:block absolute top-1/2 right-[8%] -translate-y-1/2 w-[520px] h-[520px] rounded-full bg-accent/15 blur-3xl" aria-hidden="true"></div>
       
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="pt-16 pb-12 sm:pt-20 sm:pb-14 md:pt-24 md:pb-20">
-          <div className="grid xl:grid-cols-2 gap-16 items-center">
+        <div className="pt-20 pb-16 sm:pt-28 sm:pb-20 md:pt-40 md:pb-28">
+          <div className="grid xl:grid-cols-[minmax(0,1fr)_340px] gap-12 items-center">
             {/* Left side - Text content */}
-            <div className="max-w-2xl pt-8 mx-auto xl:mx-0">
-              <h1 className="font-heading text-3xl xs:text-4xl sm:text-5xl md:text-6xl font-normal tracking-tight text-primary leading-[1.1] mb-6 animate-fade-in-up">
-                <span className="block">Tame AI Sprawl.</span>
-                <span className="block">Find it.</span>
-                <span className="block">Control it.</span>
-                <span className="block">Put it to work at scale in your business.</span>
+            <div className="max-w-3xl xl:max-w-none mx-auto xl:mx-0">
+              {/* Line breaks are set by hand so no line is a single word:
+                  desktop  "The demo impressed everyone." / "Governance asked for" / "the other slides."
+                  smaller  "The demo" / "impressed everyone." / "Governance asked for" / "the other slides." */}
+              <h1 className="font-heading text-[clamp(1.75rem,8.5vw,2.125rem)] sm:text-5xl lg:text-6xl xl:text-[3.25rem] font-normal tracking-tight text-primary leading-[1.08] mb-8 animate-fade-in-up">
+                <span className="block">
+                  The demo <br className="xl:hidden" />
+                  impressed everyone.
+                </span>
+                <span className="block bg-gradient-to-r from-accent-dark via-accent to-accent-dark bg-clip-text text-transparent">
+                  Governance asked for
+                </span>
+                <span className="block bg-gradient-to-r from-accent-dark via-accent to-accent-dark bg-clip-text text-transparent pb-1">
+                  the other slides.
+                </span>
               </h1>
-              
-              <div className="space-y-6 sm:space-y-8 mb-8 animate-fade-in-up-delay max-w-xl">
-                <p className="font-sans text-base sm:text-lg text-gray-700 leading-relaxed">
-                  Through a strategic alliance with a globally recognized, multi‑billion‑dollar cybersecurity leader, organizations gain access to a proven, secure enterprise AI platform designed for internal AI adoption at scale.
-                </p>
-                <p className="font-sans text-base sm:text-lg text-gray-700 leading-relaxed">
-                  The platform gives leadership teams clear visibility, control, and confidence as AI usage expands across the business, while enabling employees to build and use AI through low‑code and no‑code tools without slowing teams down.
-                </p>
-              </div>
-              
-              <div className="mb-10 animate-fade-in-up-delay space-y-1">
-                <p className="font-sans text-base sm:text-lg md:text-xl text-accent font-semibold">
-                  Visibility enables governance.
-                </p>
-                <p className="font-sans text-base sm:text-lg md:text-xl text-accent font-semibold">
-                  Control enables scale.
-                </p>
-                <p className="font-sans text-base sm:text-lg md:text-xl text-accent font-semibold">
-                  Confidence enables adoption.
-                </p>
-              </div>
 
-              {/* Platform certifications — enterprise trust signal */}
-              <CertificationBadges size="sm" className="justify-start mb-10 animate-fade-in-up-delay-2" />
-              
-              {/* Trust Indicators */}
-              <div className="flex flex-wrap items-center gap-4 sm:gap-6 text-xs sm:text-sm text-gray-600 animate-fade-in-up-delay-3">
-                <div className="flex items-center gap-2">
-                  <svg className="w-4 h-4 text-accent flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
-                  </svg>
-                  <span className="font-medium">SOC 2 Certified</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <svg className="w-4 h-4 text-accent flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
-                  </svg>
-                  <span className="font-medium">Enterprise-Grade Security</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <svg className="w-4 h-4 text-accent flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
-                  </svg>
-                  <span className="font-medium">99.9% Uptime SLA</span>
-                </div>
-              </div>
+              <p className="font-sans text-lg text-gray-600 leading-relaxed text-pretty max-w-2xl mb-8 animate-fade-in-up-delay">
+                <span className="font-semibold text-primary">ReadyAI built the deck.</span>{' '}
+                Executive judgment and technical expertise turn AI decisions into business value.
+              </p>
+
+              <Link
+                to="/about-us"
+                className="group inline-flex items-center gap-2 font-sans text-base font-semibold text-primary border-b border-primary/20 hover:border-accent-dark hover:text-accent-dark pb-1 transition-colors animate-fade-in-up-delay-2"
+              >
+                Learn more
+                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+              </Link>
             </div>
 
             {/* Right side - Stacked layers animation */}
             <div className="hidden xl:flex justify-center items-center">
-              <div className="relative w-[500px] h-[600px] flex items-start justify-center pt-32 scale-[1.3] 2xl:scale-[1.4] origin-center" style={{ perspective: '2000px', perspectiveOrigin: '50% 50%' }}>
+              <div className="relative w-[500px] h-[440px] flex items-start justify-center pt-6 scale-[0.68] origin-center" style={{ perspective: '2000px', perspectiveOrigin: '50% 50%' }}>
                 {/* Layer 1 - Bottom */}
                 <div 
                   className="absolute w-96 h-64 shadow-2xl"

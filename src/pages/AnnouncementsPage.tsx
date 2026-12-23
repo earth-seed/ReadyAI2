@@ -206,26 +206,6 @@ const AnnouncementsPage: React.FC = () => {
           </>
         )}
       </div>
-
-      {/* CTA */}
-      <div className="bg-gradient-to-br from-primary via-primary-light to-primary-dark py-16">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="font-heading text-3xl md:text-4xl font-medium text-white mb-6">
-            Want to connect with the ReadyAI team?
-          </h2>
-          <p className="font-sans text-lg text-white/90 mb-8 leading-relaxed">
-            Catch us at an upcoming event, or book time to talk through your enterprise AI strategy.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="https://meetings-na2.hubspot.com/carol-eastman" target="_blank" rel="noopener noreferrer">
-              <button className="inline-flex items-center gap-2 px-8 py-4 bg-accent text-white rounded-lg font-sans font-semibold hover:bg-accent-dark transition-all shadow-lg hover:shadow-xl">
-                Book a Demo
-                <ArrowRight className="w-5 h-5" />
-              </button>
-            </a>
-          </div>
-        </div>
-      </div>
     </div>
   );
 };

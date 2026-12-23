@@ -17,6 +17,13 @@
     font-weight: 600;
     letter-spacing: -0.02em;
     line-height: 1.2;
+    /* Even line lengths so headings don't end with a single orphaned word */
+    text-wrap: balance;
+  }
+
+  /* Avoid a lone last word on paragraphs */
+  p, li, blockquote {
+    text-wrap: pretty;
   }
 
   /* iPhone SE and small mobile optimization */

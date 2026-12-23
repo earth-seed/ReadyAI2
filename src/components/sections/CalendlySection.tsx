@@ -37,7 +37,7 @@ const CalendlySection: React.FC = () => {
           rel="noopener noreferrer"
           className="inline-flex w-full items-center justify-center rounded-lg bg-accent px-6 py-3 font-sans font-semibold text-white transition-colors hover:bg-accent-dark"
         >
-          Schedule a Call
+          Meet ReadyAI
         </a>
 
         <p className="mt-3 text-center font-sans text-xs text-gray-500">

@@ -120,15 +120,9 @@ const IndustryPage: React.FC = () => {
                   Connect with our industry specialists to explore how ReadyAI can secure and scale your AI operations
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                  <Link to="/contact" className="w-full sm:w-auto">
-                    <button className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-accent text-white rounded-xl font-sans font-semibold hover:bg-accent-dark hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
-                      Contact Our Team
-                      <ArrowRight className="w-5 h-5" />
-                    </button>
-                  </Link>
                   <CalendlyBtn
                     url="https://meetings-na2.hubspot.com/carol-eastman"
-                    text="Schedule a Demo"
+                    text="Meet ReadyAI"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-white/10 backdrop-blur-sm text-white rounded-xl font-sans font-semibold hover:bg-white/20 transition-all duration-300 border border-white/20"
                   />
                 </div>
@@ -295,7 +289,7 @@ const IndustryPage: React.FC = () => {
                     </p>
                     <CalendlyBtn
                       url="https://meetings-na2.hubspot.com/carol-eastman"
-                      text="Explore your secure AI workspace"
+                      text="Meet ReadyAI"
                       className="inline-flex items-center gap-3 px-8 py-4 bg-accent text-white rounded-xl font-sans font-semibold hover:bg-accent-dark hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
                     />
                   </div>
@@ -363,15 +357,9 @@ const IndustryPage: React.FC = () => {
                   Connect with our industry specialists to explore how ReadyAI can secure and scale your AI operations
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                  <Link to="/contact" className="w-full sm:w-auto">
-                    <button className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-accent text-white rounded-xl font-sans font-semibold hover:bg-accent-dark hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
-                      Contact Our Team
-                      <ArrowRight className="w-5 h-5" />
-                    </button>
-                  </Link>
                   <CalendlyBtn
                     url="https://meetings-na2.hubspot.com/carol-eastman"
-                    text="Schedule a Demo"
+                    text="Meet ReadyAI"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-white/10 backdrop-blur-sm text-white rounded-xl font-sans font-semibold hover:bg-white/20 transition-all duration-300 border border-white/20"
                   />
                 </div>
