@@ -207,7 +207,7 @@ const FaqPage: React.FC = () => {
                           rel="noopener noreferrer"
                           className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-accent to-accent-dark text-white rounded-lg font-sans font-semibold hover:shadow-xl transition-all duration-200 transform hover:-translate-y-0.5"
                         >
-                          Book a Demo
+                          Meet ReadyAI
                           <svg
                             className="w-4 h-4"
                             fill="none"
@@ -319,7 +319,7 @@ const FaqPage: React.FC = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <CalendlyBtn
               url="https://meetings-na2.hubspot.com/carol-eastman"
-              text="Book a Demo"
+              text="Meet ReadyAI"
               className="inline-flex items-center gap-2 px-8 py-4 bg-accent text-white rounded-lg font-sans font-semibold hover:bg-accent-dark transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
             />
           </div>

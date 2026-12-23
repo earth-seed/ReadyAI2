@@ -90,7 +90,7 @@ const ScrollTriggeredCTA: React.FC<ScrollTriggeredCTAProps> = ({
                 <BookDemoCTA
                   variant="primary"
                   size="md"
-                  text="Book a Demo"
+                  text="Meet ReadyAI"
                   onTrack={handleCTAClick}
                   className="flex-1"
                 />

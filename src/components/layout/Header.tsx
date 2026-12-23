@@ -94,7 +94,7 @@ const Header: React.FC = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center px-3 xl:px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm text-white bg-primary hover:bg-primary-dark focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-accent"
             >
-              Book a Demo
+              Meet ReadyAI
             </a>
           </div>
 
@@ -167,7 +167,7 @@ const Header: React.FC = () => {
                 rel="noopener noreferrer"
                 className="block text-center w-full px-4 py-2 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-primary hover:bg-primary-dark"
               >
-                Book a Demo
+                Meet ReadyAI
               </a>
             </div>
           </div>

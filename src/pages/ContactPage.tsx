@@ -123,11 +123,11 @@ const ContactPage: React.FC = () => {
                     <Calendar className="w-5 h-5" />
                   </div>
                   <h3 className="font-heading text-xl md:text-2xl font-normal">
-                    Schedule a Demo
+                    Meet With Our Team
                   </h3>
                 </div>
                 <p className="font-sans text-base text-white/90 leading-relaxed mb-5">
-                  See ReadyAI.dev in action. Book a personalized walkthrough with our team to explore how we can help secure and scale your AI operations.
+                  Meet with our team to align on internal AI strategy, governance priorities, and practical next steps.
                 </p>
                 <a
                   href="https://meetings-na2.hubspot.com/carol-eastman"
@@ -135,7 +135,7 @@ const ContactPage: React.FC = () => {
                   rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 bg-white text-primary rounded-lg font-sans font-semibold hover:bg-gray-50 transition-all hover:shadow-xl"
                 >
-                  Book a Demo
+                  Meet ReadyAI
                 </a>
               </div>
             </div>

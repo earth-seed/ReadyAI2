@@ -1,9 +1,10 @@
 import React, { useState } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
 import { Services, SOLUTIONS } from '../utils/constants';
-import { ArrowRight, Cpu, Layers, LayoutDashboard, Shield, TrendingDown, Zap, Check, Brain, Users, Lock, BarChart3, Database, Eye, FileText, AlertTriangle, Target, TrendingUp, ChevronRight, DollarSign, ChevronDown, BookOpen, GitBranch, RefreshCw, Boxes } from 'lucide-react';
+import { ArrowRight, Cpu, Layers, LayoutDashboard, Shield, TrendingDown, Zap, Check, Brain, Users, Lock, BarChart3, Database, Eye, FileText, AlertTriangle, Target, TrendingUp, ChevronRight, DollarSign, ChevronDown, BookOpen, GitBranch, Boxes } from 'lucide-react';
 import Button from '../components/ui/Button';
 import CalendlyBtn from '../components/sections/CalendlyBtn';
+import Banner3Section from '../components/sections/Banner3Section';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const iconMap = {
@@ -120,17 +121,10 @@ const SolutionsPage: React.FC = () => {
                   Delivered through our proven global enterprise AI Platform Partner, the operating layer brings models, agents, and integrations into a structured, secure environment designed for enterprise oversight, including those built using low‑code and no‑code tools.
                 </p>
                 
-                <p className="font-sans text-base md:text-lg text-white/90 mb-10 leading-relaxed max-w-3xl">
+                <p className="font-sans text-base md:text-lg text-white/90 leading-relaxed max-w-3xl">
                   ReadyAI.dev supports leadership teams in adopting and applying these capabilities responsibly across internal AI use, without compromising governance or control.
                 </p>
                 
-                <div className="flex flex-col sm:flex-row gap-4">
-                <CalendlyBtn
-                  url="https://meetings-na2.hubspot.com/carol-eastman"
-                  text="Book a Leadership Conversation"
-                  className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-white/10 backdrop-blur-sm text-white rounded-xl font-sans font-semibold hover:bg-white/20 transition-all duration-300 border border-white/20"
-                />
-                </div>
               </div>
             </div>
           </div>
@@ -363,67 +357,10 @@ const SolutionsPage: React.FC = () => {
                 </motion.div>
               )}
             </AnimatePresence>
-
-            {/* CTA Section */}
-            <div className="text-center mt-12">
-              <CalendlyBtn
-                url="https://meetings-na2.hubspot.com/carol-eastman"
-                text="See How It Works"
-                className="inline-flex items-center gap-3 px-8 py-4 bg-accent text-white rounded-xl font-sans font-semibold hover:bg-accent-dark hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 shadow-lg"
-              />
-            </div>
           </div>
 
-          {/* Operational Management Section */}
-          <div className="bg-gradient-to-br from-primary via-primary-light to-primary-dark py-20">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="text-center mb-12">
-                <p className="font-sans text-accent text-sm md:text-base uppercase tracking-widest mb-6">
-                  Operations Layer
-                </p>
-                <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-normal text-white mb-6">
-                  Operational Management
-                </h2>
-                <p className="font-sans text-base text-white/90 max-w-3xl mx-auto leading-relaxed">
-                  Maintain complete control over your AI ecosystem with comprehensive lifecycle management.
-                </p>
-              </div>
-
-              {/* Agent Management Card */}
-              <div className="max-w-5xl mx-auto">
-                <div className="bg-white rounded-2xl p-8 md:p-12 shadow-2xl">
-                  <div className="flex items-start gap-6 mb-6">
-                    <div className="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center flex-shrink-0">
-                      <RefreshCw className="w-8 h-8 text-accent" />
-                    </div>
-                    <div>
-                      <h3 className="font-heading text-2xl md:text-3xl font-normal text-primary mb-3">
-                        Agent Management
-                      </h3>
-                      <p className="font-sans text-base text-accent mb-4 font-medium">
-                        Govern, optimize, and evolve every AI agent with ease.
-                      </p>
-                    </div>
-                  </div>
-                  
-                  <div className="space-y-4 text-primary-light font-sans text-base leading-relaxed">
-                    <p>
-                      Take control of your AI, so you can enjoy optimal AI performance with our built-in lifecycle management.
-                    </p>
-                    <p>
-                      With the platform, you can manage the entire lifecycle of your agent, from initial customization to ongoing data and LLM updates, ensuring continuous optimization.
-                    </p>
-                    <p>
-                      You can also train your AI with real-time data and monitor its performance to guarantee efficiency. The platform enables effortless LLM swaps, retaining context and knowledge, with no integration or financial hurdles.
-                    </p>
-                    <p className="text-primary font-semibold text-lg">
-                      It gives CIOs full internal AI control — with no chaos, no duplication, and no vendor lock-in.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          {/* Enterprise AI Platform Capabilities (moved from the homepage) */}
+          <Banner3Section />
 
           {/* Service Offerings Section */}
           <div className="bg-accent2-lightest py-20">
@@ -489,47 +426,14 @@ const SolutionsPage: React.FC = () => {
 
               <div className="text-center mt-12">
                 <a
-                  href="/contact"
+                  href="https://meetings-na2.hubspot.com/carol-eastman"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-3 px-8 py-4 bg-primary text-white rounded-xl font-sans font-semibold hover:bg-primary-dark hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
                 >
-                  Talk to Our Team
+                  Meet ReadyAI
                   <ArrowRight className="w-5 h-5" />
                 </a>
-              </div>
-            </div>
-          </div>
-
-          {/* Quote Section */}
-          <div className="bg-gradient-to-br from-primary via-primary-light to-primary-dark py-20">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="flex flex-col lg:flex-row items-center gap-12">
-                {/* Carol's Image */}
-                <div className="lg:w-1/3">
-                  <img 
-                    src="/assets/images/readyai-carol-eastman.jpeg" 
-                    alt="Carol Eastman - CEO of ReadyAI" 
-                    className="rounded-2xl shadow-2xl w-full max-w-md mx-auto lg:mx-0"
-                  />
-                </div>
-                
-                {/* Quote and CTA */}
-                <div className="lg:w-2/3 text-center lg:text-left">
-                  <blockquote className="font-heading text-2xl md:text-3xl lg:text-4xl text-white mb-8 leading-tight italic">
-                    "ReadyAI.dev bridges governance and innovation — empowering enterprises to scale AI responsibly and confidently."
-                  </blockquote>
-                  
-                  <div className="text-white/90 text-xl mb-8">
-                    — Carol Eastman, CEO, ReadyAI.dev
-                  </div>
-                  
-                  <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                    <CalendlyBtn
-                      url="https://meetings-na2.hubspot.com/carol-eastman"
-                      text="Schedule a Call"
-                      className="inline-flex items-center gap-3 px-8 py-4 bg-accent text-white rounded-xl font-sans font-semibold hover:bg-accent-dark hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
-                    />
-                  </div>
-                </div>
               </div>
             </div>
           </div>
@@ -660,7 +564,7 @@ const SolutionsPage: React.FC = () => {
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <CalendlyBtn
                   url="https://meetings-na2.hubspot.com/carol-eastman"
-                  text="Book a Call With Us"
+                  text="Meet ReadyAI"
                   className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-accent text-white rounded-xl font-sans font-semibold hover:bg-accent-dark hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
                 />
               </div>
@@ -1031,15 +935,9 @@ const SolutionsPage: React.FC = () => {
                   Connect with our team to explore how ReadyAI can secure and scale your AI operations
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                  <Link to="/contact" className="w-full sm:w-auto">
-                    <button className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-accent text-white rounded-xl font-sans font-semibold hover:bg-accent-dark hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
-                      Contact Our Team
-                      <ArrowRight className="w-5 h-5" />
-                    </button>
-                  </Link>
                   <CalendlyBtn
                     url="https://meetings-na2.hubspot.com/carol-eastman"
-                    text="Schedule a Demo"
+                    text="Meet ReadyAI"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-white/10 backdrop-blur-sm text-white rounded-xl font-sans font-semibold hover:bg-white/20 transition-all duration-300 border border-white/20"
                   />
                 </div>

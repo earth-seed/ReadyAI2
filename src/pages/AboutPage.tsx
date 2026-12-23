@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { Shield, Target, Users, Zap, Award, Globe, Lock, TrendingUp, CheckCircle, ArrowRight, FileText } from 'lucide-react';
-import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router-dom';
 import BenMarshallArticleOverlay from '../components/ui/BenMarshallArticleOverlay';
-import { LEADERSHIP_PATH, LeadershipShowcase } from '../components/sections/AboutLeadership';
+import { LEADERSHIP_PATH } from '../components/sections/AboutLeadership';
 
 const AboutPage: React.FC = () => {
   const [benArticleOverlayOpen, setBenArticleOverlayOpen] = useState(false);
@@ -141,8 +141,6 @@ const AboutPage: React.FC = () => {
           </div>
         </div>
       </div>
-
-      <LeadershipShowcase />
 
       {/* The Challenge Section */}
       <div className="bg-gradient-to-br from-primary via-primary-light to-primary-dark py-16 md:py-20">
@@ -326,15 +324,9 @@ const AboutPage: React.FC = () => {
             our platform can help you&nbsp;succeed.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link to="/contact">
-              <button className="inline-flex items-center gap-2 px-8 py-4 bg-white text-primary rounded-lg font-sans font-semibold hover:bg-gray-50 transition-all shadow-lg hover:shadow-xl">
-                Contact Our Team
-                <ArrowRight className="w-5 h-5" />
-              </button>
-            </Link>
             <a href="https://meetings-na2.hubspot.com/carol-eastman" target="_blank" rel="noopener noreferrer">
               <button className="inline-flex items-center gap-2 px-8 py-4 bg-accent text-white rounded-lg font-sans font-semibold hover:bg-accent-dark transition-all shadow-lg hover:shadow-xl">
-                Book a Demo
+                Meet ReadyAI
                 <ArrowRight className="w-5 h-5" />
               </button>
             </a>

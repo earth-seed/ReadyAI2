@@ -23,7 +23,7 @@ const PageCTA: React.FC<PageCTAProps> = ({
   variant = 'section',
   title = "Ready to Secure Your AI Operations?",
   description = "Get started with ReadyAI and transform your enterprise AI strategy.",
-  ctaText = "Book a Demo",
+  ctaText = "Meet ReadyAI",
   secondaryCtaText = "Download Guide",
   showSecondaryCta = true,
   gatedContent,

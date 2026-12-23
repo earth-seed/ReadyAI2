@@ -2,7 +2,6 @@ import React, { useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { ArrowRight, Play, Calendar, ExternalLink, ArrowUpDown } from "lucide-react";
-import { Link } from "react-router-dom";
 import youtubeShorts from "../data/youtubeShorts.json";
 import { youtubeShortOverrides } from "../data/youtubeShortOverrides";
 
@@ -451,19 +450,13 @@ const VideosPage: React.FC = () => {
             organizational AI governance, our platform can help you succeed.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link to="/contact">
-              <button className="inline-flex items-center gap-2 px-8 py-4 bg-white text-primary rounded-lg font-sans font-semibold hover:bg-gray-50 transition-all shadow-lg hover:shadow-xl">
-                Contact Our Team
-                <ArrowRight className="w-5 h-5" />
-              </button>
-            </Link>
             <a
               href="https://meetings-na2.hubspot.com/carol-eastman"
               target="_blank"
               rel="noopener noreferrer"
             >
               <button className="inline-flex items-center gap-2 px-8 py-4 bg-accent text-white rounded-lg font-sans font-semibold hover:bg-accent-dark transition-all shadow-lg hover:shadow-xl">
-                Book a Demo
+                Meet ReadyAI
                 <ArrowRight className="w-5 h-5" />
               </button>
             </a>

@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { ExperienceStrip, LeadershipSection } from '../components/sections/AboutLeadership';
+import { ExperienceStrip, GovernanceDisciplines, LeadershipSection } from '../components/sections/AboutLeadership';
 
 const LeadershipPage: React.FC = () => {
   React.useEffect(() => {
@@ -38,6 +38,8 @@ const LeadershipPage: React.FC = () => {
 
       <LeadershipSection />
 
+      <GovernanceDisciplines />
+
       {/* CTA Section */}
       <div className="bg-gradient-to-br from-primary via-primary-light to-primary-dark py-16 sm:py-20 md:py-24">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -54,7 +56,7 @@ const LeadershipPage: React.FC = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-accent text-white rounded-lg font-sans font-semibold hover:bg-accent-dark transition-all shadow-lg hover:shadow-xl"
             >
-              Book a Leadership Call
+              Meet ReadyAI
               <ArrowRight className="w-5 h-5" />
             </a>
             <Link

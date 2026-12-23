@@ -137,7 +137,7 @@ const PlatformExplorationPopup: React.FC<PlatformExplorationPopupProps> = ({
                 isFullWidth
                 className="font-sans font-medium"
               >
-                Book a Call with Carol
+                Meet ReadyAI
                 <ArrowRight className="w-4 h-4 ml-2" />
               </Button>
               

@@ -18,11 +18,6 @@ const Footer: React.FC = () => {
                 className="h-8 w-auto mx-auto md:mx-0"
               />
             </li>
-            <li>
-              <p className="text-gray-500 text-sm">
-                Simplify AI adoption with a secure, flexible platform that meets your specific business needs
-              </p>
-            </li>
           </ul>
 
           {/* Contact */}
@@ -56,6 +51,11 @@ const Footer: React.FC = () => {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link to="/about-us/leadership" className="text-gray-500 hover:text-gray-900">
+                  Leadership
+                </Link>
+              </li>
             </ul>
           </div>
 

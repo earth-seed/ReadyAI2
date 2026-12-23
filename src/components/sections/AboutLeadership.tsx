@@ -43,18 +43,6 @@ export const LEADERS: Leader[] = [
     ],
   },
   {
-    id: 'peter-moore',
-    name: <>Peter Moore</>,
-    title: <>Senior Strategic Advisor</>,
-    image: '/assets/images/readyai-peter-moore.jpg',
-    alt: 'Peter Moore',
-    bio: [
-      <>Peter Moore serves as Senior Strategic Advisor at ReadyAI, bringing decades of global executive advisory experience across business strategy, digital transformation, enterprise technology, and growth. He has worked as an advisor to senior leaders at many of the world&rsquo;s most recognized organizations, including Citigroup, Johnson &amp; Johnson, Microsoft, Amgen, FedEx, ICANN, SAP, SAS Institute, SpaceX, Splunk, Uber, VMware, and others.</>,
-      <>Peter, whose brother is acclaimed business author Geoffrey Moore, helps companies compete through periods of digital disruption by developing new business models, competitive strategies, and technology initiatives. He has also built a network of senior advisors with deep experience across the technology sector. Earlier in his career, he served as Senior Vice President of Corporate Relations at the New York Stock Exchange, overseeing strategic planning, corporate marketing, media relations, government relations, and research.</>,
-      <>He brings guidance, deep experience and insights to the clients of ReadyAI who are searching for answers in AI adoption that only years in market can provide.</>,
-    ],
-  },
-  {
     id: 'susan-tweedy',
     name: <>Susan Tweedy</>,
     title: <>Sr Consulting Partner</>,
@@ -107,7 +95,6 @@ export const LEADERS: Leader[] = [
 const EXPERIENCE = [
   'Walmart',
   'Bank of America',
-  'New York Stock Exchange',
   'ICANN',
   'Medtronic',
   'Solventum',
@@ -136,7 +123,7 @@ export const ExperienceStrip: React.FC = () => (
 const LeaderCard: React.FC<{ leader: Leader }> = ({ leader }) => (
   <article
     id={leader.id}
-    className="bg-white rounded-2xl shadow-md hover:shadow-lg transition-shadow overflow-hidden flex flex-col scroll-mt-28"
+    className="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(50%-1rem)] bg-white rounded-2xl shadow-md hover:shadow-lg transition-shadow overflow-hidden flex flex-col scroll-mt-28"
   >
     <div className="relative aspect-[16/10] overflow-hidden">
       <img
@@ -225,7 +212,8 @@ export const LeadershipSection: React.FC = () => {
         </div>
 
         {/* Team */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+        {/* Flex rather than grid so an odd last card sits centered */}
+        <div className="flex flex-wrap justify-center gap-6 lg:gap-8">
           {LEADERS.map((leader) => (
             <LeaderCard key={leader.id} leader={leader} />
           ))}
@@ -255,10 +243,10 @@ export const LeadershipShowcase: React.FC<{ className?: string }> = ({ className
           <div className="max-w-2xl">
             <p className="font-sans text-accent text-sm md:text-base uppercase tracking-widest mb-4">Leadership</p>
             <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-normal text-primary mb-4">
-              Led by Experienced Enterprise Executives
+              The people in the room when it matters.
             </h2>
             <p className="font-sans text-base md:text-lg text-gray-700 leading-relaxed">
-              Former CIOs, general counsel, and executives from some of the world&rsquo;s most regulated organizations.
+              Different disciplines, one governance conversation.
             </p>
           </div>
           <Link
@@ -270,17 +258,15 @@ export const LeadershipShowcase: React.FC<{ className?: string }> = ({ className
           </Link>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-x-3 gap-y-6 sm:gap-x-4">
-          {people.map((person, index) => (
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-x-3 gap-y-6 sm:gap-x-4">
+          {people.map((person) => (
             <Link
               key={person.id}
               to={`${LEADERSHIP_PATH}#${person.id}`}
-              className={`group block ${index === 0 ? 'col-span-2 sm:col-span-1' : ''}`}
+              className="group block"
             >
               <div
-                className={`relative rounded-xl overflow-hidden shadow-md group-hover:shadow-xl transition-shadow ${
-                  index === 0 ? 'aspect-[4/3] sm:aspect-[3/4]' : 'aspect-[3/4]'
-                }`}
+                className="relative aspect-[3/4] rounded-xl overflow-hidden shadow-md group-hover:shadow-xl transition-shadow"
               >
                 <img
                   src={person.image}
@@ -299,3 +285,49 @@ export const LeadershipShowcase: React.FC<{ className?: string }> = ({ className
     </section>
   );
 };
+
+const DISCIPLINES = [
+  { title: 'Strategic governance', text: 'Align AI decisions with business priorities and board oversight.' },
+  { title: 'Operating model', text: 'Define who decides, who acts, and when to escalate.' },
+  { title: 'Policy and acceptable use', text: 'Set clear expectations for responsible AI use and employee accountability.' },
+  { title: 'Data governance', text: 'Establish clear rules for data access, privacy, and quality.' },
+  { title: 'Risk and compliance', text: 'Address regulatory, operational, and AI-specific risks.' },
+  { title: 'Technology governance', text: 'Establish oversight for AI architecture, security, and change.' },
+  { title: 'Agentic AI governance', text: 'Define agent permissions, human oversight, and accountability.' },
+  { title: 'Financial governance', text: 'Prioritize AI investment, monitor spending, and assess return.' },
+  { title: 'Organizational change', text: 'Equip your workforce to adopt AI with confidence.' },
+  { title: 'Performance governance', text: 'Measure adoption, outcomes, and AI performance over time.' },
+];
+
+/** Leadership page: the ten governance disciplines the team covers */
+export const GovernanceDisciplines: React.FC = () => (
+  <section className="bg-accent2-lightest py-16 md:py-24">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="text-center max-w-3xl mx-auto mb-12 md:mb-14">
+        <p className="font-sans text-accent-dark text-sm md:text-base font-semibold uppercase tracking-widest mb-4">
+          Ten Disciplines. One Governance Framework.
+        </p>
+        <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-normal text-primary mb-5">
+          Leadership that turns AI governance into business value
+        </h2>
+        <p className="font-sans text-base md:text-lg text-gray-700 leading-relaxed">
+          Your team gains practical governance shaped by executive judgment, with ongoing guidance to strengthen AI
+          decisions and measure progress across investment, adoption, and business performance.
+        </p>
+      </div>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 lg:gap-5">
+        {DISCIPLINES.map((discipline, index) => (
+          <div
+            key={discipline.title}
+            className="bg-white rounded-xl border border-gray-100 shadow-sm hover:shadow-md hover:border-accent/30 transition-all p-5 sm:p-6"
+          >
+            <p className="font-heading text-2xl text-accent mb-3">{String(index + 1).padStart(2, '0')}</p>
+            <h3 className="font-sans text-base font-semibold text-primary mb-2">{discipline.title}</h3>
+            <p className="font-sans text-sm text-gray-600 leading-relaxed">{discipline.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+);

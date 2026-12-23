@@ -17,7 +17,7 @@ const BookDemoCTA: React.FC<BookDemoCTAProps> = ({
   size = 'lg',
   showIcon = true,
   className = '',
-  text = 'Book a Demo',
+  text = 'Meet ReadyAI',
   onTrack
 }) => {
   const [isHovered, setIsHovered] = useState(false);
