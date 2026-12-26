@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { useParams } from 'react-router-dom';
+import { useParams, Link } from 'react-router-dom';
 import { Services, SOLUTIONS } from '../utils/constants';
 import { ArrowRight, Cpu, Layers, LayoutDashboard, Shield, TrendingDown, Zap, Check, Brain, Users, Lock, BarChart3, Database, Eye, FileText, AlertTriangle, Target, TrendingUp, ChevronRight, DollarSign, ChevronDown, BookOpen, GitBranch, Boxes } from 'lucide-react';
 import Button from '../components/ui/Button';
@@ -425,15 +425,13 @@ const SolutionsPage: React.FC = () => {
               </div>
 
               <div className="text-center mt-12">
-                <a
-                  href="https://meetings-na2.hubspot.com/carol-eastman"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  to="/contact"
                   className="inline-flex items-center gap-3 px-8 py-4 bg-primary text-white rounded-xl font-sans font-semibold hover:bg-primary-dark hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
                 >
                   Meet ReadyAI
                   <ArrowRight className="w-5 h-5" />
-                </a>
+                </Link>
               </div>
             </div>
           </div>
@@ -563,7 +561,6 @@ const SolutionsPage: React.FC = () => {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <CalendlyBtn
-                  url="https://meetings-na2.hubspot.com/carol-eastman"
                   text="Meet ReadyAI"
                   className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-accent text-white rounded-xl font-sans font-semibold hover:bg-accent-dark hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
                 />
@@ -936,7 +933,6 @@ const SolutionsPage: React.FC = () => {
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <CalendlyBtn
-                    url="https://meetings-na2.hubspot.com/carol-eastman"
                     text="Meet ReadyAI"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-white/10 backdrop-blur-sm text-white rounded-xl font-sans font-semibold hover:bg-white/20 transition-all duration-300 border border-white/20"
                   />

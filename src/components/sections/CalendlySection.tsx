@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { Clock3, Video } from 'lucide-react';
 
 const CalendlySection: React.FC = () => {
@@ -31,14 +32,12 @@ const CalendlySection: React.FC = () => {
           </div>
         </div>
 
-        <a
-          href="https://meetings-na2.hubspot.com/carol-eastman"
-          target="_blank"
-          rel="noopener noreferrer"
+        <Link
+          to="/contact"
           className="inline-flex w-full items-center justify-center rounded-lg bg-accent px-6 py-3 font-sans font-semibold text-white transition-colors hover:bg-accent-dark"
         >
           Meet ReadyAI
-        </a>
+        </Link>
 
         <p className="mt-3 text-center font-sans text-xs text-gray-500">
           You will be redirected to our secure HubSpot booking page.

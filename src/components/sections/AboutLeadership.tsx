@@ -299,9 +299,12 @@ const DISCIPLINES = [
   { title: 'Performance governance', text: 'Measure adoption, outcomes, and AI performance over time.' },
 ];
 
-/** Leadership page: the ten governance disciplines the team covers */
-export const GovernanceDisciplines: React.FC = () => (
-  <section className="bg-accent2-lightest py-16 md:py-24">
+/** Ten governance disciplines the team covers (Leadership page and homepage) */
+export const GovernanceDisciplines: React.FC<{ className?: string }> = ({ className = 'bg-accent2-lightest' }) => {
+  // Cards take the opposite tone of the section so they stand out on either background
+  const cardTone = className.includes('bg-white') ? 'bg-accent2-lightest border-accent/10' : 'bg-white border-gray-100';
+  return (
+  <section className={`${className} py-16 md:py-24`}>
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="text-center max-w-3xl mx-auto mb-12 md:mb-14">
         <p className="font-sans text-accent-dark text-sm md:text-base font-semibold uppercase tracking-widest mb-4">
@@ -320,7 +323,7 @@ export const GovernanceDisciplines: React.FC = () => (
         {DISCIPLINES.map((discipline, index) => (
           <div
             key={discipline.title}
-            className="bg-white rounded-xl border border-gray-100 shadow-sm hover:shadow-md hover:border-accent/30 transition-all p-5 sm:p-6"
+            className={`${cardTone} rounded-xl border shadow-sm hover:shadow-md hover:border-accent/30 transition-all p-5 sm:p-6`}
           >
             <p className="font-heading text-2xl text-accent mb-3">{String(index + 1).padStart(2, '0')}</p>
             <h3 className="font-sans text-base font-semibold text-primary mb-2">{discipline.title}</h3>
@@ -330,4 +333,5 @@ export const GovernanceDisciplines: React.FC = () => (
       </div>
     </div>
   </section>
-);
+  );
+};

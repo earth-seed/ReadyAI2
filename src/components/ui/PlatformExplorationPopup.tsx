@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { X, ArrowRight, Sparkles, Shield, Users, CheckCircle } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 import Button from './Button';
 import type { CTAEventHandler } from '../../types';
 
@@ -14,6 +15,7 @@ const PlatformExplorationPopup: React.FC<PlatformExplorationPopupProps> = ({
   scrollTrigger = 60, // 60% scroll default
   onTrack
 }) => {
+  const navigate = useNavigate();
   const [isVisible, setIsVisible] = useState(false);
   const [isAnimating, setIsAnimating] = useState(false);
 
@@ -69,7 +71,8 @@ const PlatformExplorationPopup: React.FC<PlatformExplorationPopupProps> = ({
 
   const handleExploreClick = () => {
     onTrack?.('platform_exploration_clicked');
-    window.open('https://meetings-na2.hubspot.com/carol-eastman', '_blank', 'noopener,noreferrer');
+    hidePopup();
+    navigate('/contact');
   };
 
   const handleDismiss = () => {

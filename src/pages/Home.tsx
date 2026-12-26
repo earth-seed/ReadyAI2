@@ -1,7 +1,6 @@
 import React from 'react';
 import HeroSection from '../components/sections/HeroSection';
-import { LeadershipShowcase } from '../components/sections/AboutLeadership';
-import Banner1Section from '../components/sections/Banner1Section';
+import { GovernanceDisciplines, LeadershipShowcase } from '../components/sections/AboutLeadership';
 import BannerStandalone from '../components/sections/BannerStandalone';
 import Banner6Section from '../components/sections/Banner6Section';
 // import GatedContentSection from '../components/sections/GatedContentSection';
@@ -18,9 +17,9 @@ const Home: React.FC = () => {
     <div>
       <HeroSection />
       <LeadershipShowcase className="bg-accent2-lightest" />
-      <Banner1Section />
-      <BannerStandalone />
       <Banner6Section />
+      <GovernanceDisciplines />
+      <BannerStandalone />
       {/* <GatedContentSection /> */}
       <CtaSection />
       <SocialSection />

@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { ChevronDown, Cpu, Shield, Zap, Rocket } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import CalendlyBtn from '../components/sections/CalendlyBtn';
@@ -198,13 +199,11 @@ const FaqPage: React.FC = () => {
                       })}
                     </div>
 
-                    {/* Book a Demo Button */}
+                    {/* Meet ReadyAI Button */}
                     {faq.hasButton && (
                       <div className="mt-6">
-                        <a
-                          href="https://meetings-na2.hubspot.com/carol-eastman"
-                          target="_blank"
-                          rel="noopener noreferrer"
+                        <Link
+                          to="/contact"
                           className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-accent to-accent-dark text-white rounded-lg font-sans font-semibold hover:shadow-xl transition-all duration-200 transform hover:-translate-y-0.5"
                         >
                           Meet ReadyAI
@@ -221,7 +220,7 @@ const FaqPage: React.FC = () => {
                               d="M13 7l5 5m0 0l-5 5m5-5H6"
                             />
                           </svg>
-                        </a>
+                        </Link>
                       </div>
                     )}
                   </div>
@@ -314,11 +313,10 @@ const FaqPage: React.FC = () => {
             Still have questions?
           </h3>
           <p className="font-sans text-white/90 mb-6 max-w-2xl mx-auto">
-            We'd love to help. Book a demo to see how ReadyAI.dev can help you unify, govern, and scale AI across your enterprise.
+            We'd love to help. Reach out to see how ReadyAI.dev can help you unify, govern, and scale AI across your enterprise.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <CalendlyBtn
-              url="https://meetings-na2.hubspot.com/carol-eastman"
               text="Meet ReadyAI"
               className="inline-flex items-center gap-2 px-8 py-4 bg-accent text-white rounded-lg font-sans font-semibold hover:bg-accent-dark transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
             />
