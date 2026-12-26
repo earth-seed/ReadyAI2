@@ -121,7 +121,6 @@ const IndustryPage: React.FC = () => {
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <CalendlyBtn
-                    url="https://meetings-na2.hubspot.com/carol-eastman"
                     text="Meet ReadyAI"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-white/10 backdrop-blur-sm text-white rounded-xl font-sans font-semibold hover:bg-white/20 transition-all duration-300 border border-white/20"
                   />
@@ -288,7 +287,6 @@ const IndustryPage: React.FC = () => {
                       Build trust, reduce risk, and innovate responsibly with transparent, compliant AI — powered by the only platform designed for enterprise-grade governance.
                     </p>
                     <CalendlyBtn
-                      url="https://meetings-na2.hubspot.com/carol-eastman"
                       text="Meet ReadyAI"
                       className="inline-flex items-center gap-3 px-8 py-4 bg-accent text-white rounded-xl font-sans font-semibold hover:bg-accent-dark hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
                     />
@@ -358,7 +356,6 @@ const IndustryPage: React.FC = () => {
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <CalendlyBtn
-                    url="https://meetings-na2.hubspot.com/carol-eastman"
                     text="Meet ReadyAI"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-white/10 backdrop-blur-sm text-white rounded-xl font-sans font-semibold hover:bg-white/20 transition-all duration-300 border border-white/20"
                   />

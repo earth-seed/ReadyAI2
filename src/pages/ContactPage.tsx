@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mail, Phone, MapPin, Calendar, MessageCircle } from 'lucide-react';
+import { Mail, Phone, MapPin, MessageCircle } from 'lucide-react';
 import ContactForm from '../components/layout/ContactForm';
 
 const ContactPage: React.FC = () => {
@@ -23,7 +23,7 @@ const ContactPage: React.FC = () => {
               Contact Us
             </h1>
             <p className="font-sans text-sm sm:text-base md:text-lg text-white/90 leading-relaxed mb-4">
-              Our team is ready to help you implement enterprise-grade AI governance. Whether you&apos;re looking to secure shadow AI, streamline compliance, or scale your AI infrastructure, we&apos;re here to support your journey every step of the way.
+              Share where your organization is headed with AI&hellip; we&rsquo;ll explore how ReadyAI can advance your strategy.
             </p>
             <div className="flex items-center gap-2 text-accent font-sans text-sm sm:text-base md:text-lg font-medium">
               <MessageCircle className="w-4 h-4 sm:w-5 sm:h-5" />
@@ -110,33 +110,6 @@ const ContactPage: React.FC = () => {
                     </p>
                   </div>
                 </div>
-              </div>
-            </div>
-
-            {/* Schedule Demo Card */}
-            <div className="bg-gradient-to-br from-primary via-primary-light to-primary-dark rounded-2xl shadow-lg p-6 text-white relative overflow-hidden">
-              <div className="absolute top-0 right-0 w-24 h-24 bg-white/5 rounded-full blur-2xl"></div>
-              <div className="absolute bottom-0 left-0 w-32 h-32 bg-accent/10 rounded-full blur-3xl"></div>
-              <div className="relative z-10">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center backdrop-blur-sm">
-                    <Calendar className="w-5 h-5" />
-                  </div>
-                  <h3 className="font-heading text-xl md:text-2xl font-normal">
-                    Meet With Our Team
-                  </h3>
-                </div>
-                <p className="font-sans text-base text-white/90 leading-relaxed mb-5">
-                  Meet with our team to align on internal AI strategy, governance priorities, and practical next steps.
-                </p>
-                <a
-                  href="https://meetings-na2.hubspot.com/carol-eastman"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 bg-white text-primary rounded-lg font-sans font-semibold hover:bg-gray-50 transition-all hover:shadow-xl"
-                >
-                  Meet ReadyAI
-                </a>
               </div>
             </div>
           </div>

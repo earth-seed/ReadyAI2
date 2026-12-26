@@ -50,15 +50,13 @@ const LeadershipPage: React.FC = () => {
             Meet with our team to align on internal AI strategy, governance priorities, and practical next steps.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
-              href="https://meetings-na2.hubspot.com/carol-eastman"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              to="/contact"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-accent text-white rounded-lg font-sans font-semibold hover:bg-accent-dark transition-all shadow-lg hover:shadow-xl"
             >
               Meet ReadyAI
               <ArrowRight className="w-5 h-5" />
-            </a>
+            </Link>
             <Link
               to="/about-us"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 border-2 border-white/30 text-white rounded-lg font-sans font-semibold hover:bg-white/10 transition-all"

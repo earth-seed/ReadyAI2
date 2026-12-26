@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import React, { useState } from 'react';
 import { Calendar, ArrowRight, Sparkles } from 'lucide-react';
 
@@ -15,13 +16,12 @@ interface BookDemoCTAProps {
 const BookDemoCTA: React.FC<BookDemoCTAProps> = ({
   variant = 'primary',
   size = 'lg',
-  showIcon = true,
+  showIcon = false,
   className = '',
   text = 'Meet ReadyAI',
   onTrack
 }) => {
   const [isHovered, setIsHovered] = useState(false);
-  const hubspotBookingUrl = 'https://meetings-na2.hubspot.com/carol-eastman';
 
   const handleClick = () => {
     onTrack?.('demo_booking_clicked');
@@ -57,10 +57,8 @@ const BookDemoCTA: React.FC<BookDemoCTAProps> = ({
 
   return (
     <div className="relative group">
-      <a
-        href={hubspotBookingUrl}
-        target="_blank"
-        rel="noopener noreferrer"
+      <Link
+        to="/contact"
         className={`
           ${getVariantStyles()}
           ${getSizeStyles()}
@@ -85,7 +83,7 @@ const BookDemoCTA: React.FC<BookDemoCTAProps> = ({
           {text}
           <ArrowRight className={`${iconSize} transition-transform duration-200 ${isHovered ? 'translate-x-1' : ''}`} />
         </span>
-      </a>
+      </Link>
       
       {/* Subtle glow effect for primary variant */}
       {variant === 'primary' && (

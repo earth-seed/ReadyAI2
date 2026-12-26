@@ -10,6 +10,7 @@ import {
   type MappedArticle,
 } from "../utils/strapi";
 import { OCBJ_ANNOUNCEMENT } from "../data/ocbjAnnouncement";
+import ResourcesCta from "../components/sections/ResourcesCta";
 
 // Display metadata for each engagement category
 const CATEGORY_INFO: Record<
@@ -206,6 +207,8 @@ const AnnouncementsPage: React.FC = () => {
           </>
         )}
       </div>
+
+      <ResourcesCta />
     </div>
   );
 };

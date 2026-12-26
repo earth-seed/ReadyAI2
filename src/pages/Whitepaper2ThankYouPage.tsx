@@ -55,18 +55,16 @@ const Whitepaper2ThankYouPage: React.FC = () => {
           </h2>
           <p className="font-sans text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-8">
             See how ReadyAI helps enterprises secure shadow AI, streamline compliance, and scale
-            AI adoption with confidence. Book a personalized walkthrough with our team.
+            AI adoption with confidence. Reach out to our team to start the conversation.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a
-              href="https://meetings-na2.hubspot.com/carol-eastman"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              to="/contact"
               className="inline-flex items-center justify-center gap-2 bg-primary text-white px-6 py-3 rounded-lg shadow-md hover:bg-primary-dark hover:shadow-lg transition-all duration-200 text-sm sm:text-base font-semibold"
             >
               Meet ReadyAI
               <ArrowRight className="w-4 h-4" />
-            </a>
+            </Link>
             <Link
               to="/insights"
               className="inline-flex items-center justify-center gap-2 border border-primary text-primary px-6 py-3 rounded-lg hover:bg-primary hover:text-white transition-all duration-200 text-sm sm:text-base font-semibold"

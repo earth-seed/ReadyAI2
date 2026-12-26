@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 interface CalendlyButtonProps {
   url?: string;
@@ -10,19 +11,14 @@ interface CalendlyButtonProps {
 }
 
 const CalendlyBtn: React.FC<CalendlyButtonProps> = ({
-  url = "https://meetings-na2.hubspot.com/carol-eastman",
+  url = "/contact",
   text = "Meet ReadyAI",
   className = "bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700",
 }) => {
   return (
-    <a
-      href={url}
-      target="_blank"
-      rel="noopener noreferrer"
-      className={className}
-    >
+    <Link to={url} className={className}>
       {text}
-    </a>
+    </Link>
   );
 };
 
