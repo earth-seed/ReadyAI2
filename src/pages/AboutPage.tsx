@@ -175,22 +175,21 @@ const AboutPage: React.FC = () => {
             <Reveal>
               <p className="font-heading text-xl sm:text-2xl md:text-3xl text-primary leading-snug">
                 ReadyAI brings executive judgment, governance discipline, technical fluency, and operating experience
-                together in a practical partnership. Our purpose is to give mid-market organizations the direction,
-                capabilities, and ongoing perspective to turn AI opportunity into lasting business value.
+                together in a practical partnership. Our purpose is to give leaders the direction, capabilities, and
+                ongoing perspective to turn AI opportunity into lasting business value.
               </p>
             </Reveal>
           </div>
         </Sheet>
 
-        <Section title="Enterprise ambition. Mid-market realities." tone="cream">
+        <Section title="Enterprise ambition. The advantage of focus." tone="cream">
           <Body>
-            Mid-market organizations need to keep pace with nimble startups and resource-rich enterprises while
-            managing the time, financial resources, and internal leadership capacity available to them.
+            A focused leadership team can move faster than the largest organizations and with more discipline than
+            the newest entrants. That combination is a genuine advantage when the capability behind it arrives ready.
           </Body>
           <Body>
-            Building a complete AI capability from within can place demands on people and resources already committed
-            to running the business. ReadyAI brings together the leadership perspective, methodology, technology, and
-            practical support to move forward without requiring clients to assemble every capability on their own.
+            ReadyAI brings the leadership perspective, methodology, technology, and practical support together from
+            the start. Internal teams stay focused on running the business while AI capability builds alongside them.
           </Body>
         </Section>
 
@@ -262,8 +261,8 @@ const AboutPage: React.FC = () => {
             </Reveal>
             <Reveal order={1}>
               <p className="font-sans text-base sm:text-lg md:text-xl text-white/90 mb-10 leading-relaxed">
-                ReadyAI brings leadership, governance, methodology, and technology together around one purpose: helping
-                organizations advance AI with confidence and turn investment into sustained enterprise value.
+                ReadyAI brings leadership, governance, methodology, and technology together around one purpose: advancing AI
+                with confidence and turning investment into sustained enterprise value.
               </p>
             </Reveal>
             <Reveal order={2}>

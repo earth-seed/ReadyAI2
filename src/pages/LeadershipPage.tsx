@@ -27,8 +27,9 @@ const LeadershipPage: React.FC = () => {
               Meet the Leaders Behind ReadyAI
             </h1>
             <p className="font-sans text-sm sm:text-base md:text-lg text-white/90 leading-relaxed max-w-3xl mx-auto">
-              Former CIOs, general counsel, and executives from some of the world&rsquo;s most
-              regulated organizations, guiding enterprises through AI adoption.
+              CEOs, General Counsel, CPAs, CIOs, board members and executives from some of the world&rsquo;s most
+              regulated organizations, accelerating AI into competitive advantage, margin expansion, and measurable
+              growth.
             </p>
           </div>
         </div>
@@ -44,10 +45,10 @@ const LeadershipPage: React.FC = () => {
       <div className="bg-gradient-to-br from-primary via-primary-light to-primary-dark py-16 sm:py-20 md:py-24">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal text-white mb-4 sm:mb-6">
-            Talk With Our Leadership Team
+            Begin the Conversation With Our Leadership Team
           </h2>
           <p className="font-sans text-base sm:text-lg md:text-xl text-white/90 mb-8 sm:mb-10 leading-relaxed">
-            Meet with our team to align on internal AI strategy, governance priorities, and practical next steps.
+            Explore what AI can unlock for your business, from where you stand today.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
