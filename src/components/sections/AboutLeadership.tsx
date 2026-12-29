@@ -21,11 +21,11 @@ export const CEO = {
   image: '/assets/images/readyai-carol-eastman.jpeg',
   linkedin: 'https://www.linkedin.com/in/carol-eastman/',
   bio: [
-    <>Carol Eastman is the CEO of ReadyAI.dev, leading the company with a clear focus on enterprise AI governance, security, and executive readiness.</>,
+    <>Carol Eastman is the CEO of ReadyAI, leading the company with a clear focus on enterprise AI governance, security, and executive readiness.</>,
     <>Her leadership is defined by the caliber of the team she has assembled and the operating discipline she brings to execution. Carol has built an organization grounded in accountability, strategic clarity, and enterprise trust.</>,
     <>Carol brings a global CEO perspective to one of the most important business transitions of this era. She understands that AI adoption is not simply a technology decision; it is a leadership requirement&mdash;demanding governance, data protection, risk management, and operational alignment.</>,
     <>She has also built and successfully exited two highly regulated technology companies, bringing firsthand experience in scaling organizations where security, compliance, and trust are essential.</>,
-    <>Under Carol&rsquo;s direction, ReadyAI.dev is positioned at the intersection of AI innovation, enterprise security, and executive control.</>,
+    <>Under Carol&rsquo;s direction, ReadyAI is positioned at the intersection of AI innovation, enterprise security, and executive control.</>,
   ],
 };
 
@@ -49,7 +49,7 @@ export const LEADERS: Leader[] = [
     image: '/assets/images/readyai-susan-tweedy.jpg',
     alt: 'Susan Tweedy',
     bio: [
-      <>Susan Tweedy, Sr Consulting Partner at ReadyAI.dev, brings the perspective of a former bank CIO to the organization. She advises executives where AI can create value, assess organizational readiness, and sustain results.</>,
+      <>Susan Tweedy, Sr Consulting Partner at ReadyAI, brings the perspective of a former bank CIO to the organization. She advises executives where AI can create value, assess organizational readiness, and sustain results.</>,
       <>AI adoption requires more than technology; it demands alignment, readiness, discipline, and change leadership.</>,
       <>For more than 25 years, Susan has led companies through business and technology change, drawing on a career that began as a CPA and expanded into Big 4 consulting and executive leadership. Her financial and strategic background helps her identify opportunities across people, process, technology, and leadership decisions, then turn that insight into action.</>,
     ],
@@ -72,7 +72,7 @@ export const LEADERS: Leader[] = [
     image: '/assets/images/readyai-gary-eisenberger.jpg',
     alt: 'Gary Eisenberger',
     bio: [
-      <>Gary Eisenberger joins ReadyAI.dev as a Strategic Partnership and Alliance advisor. His role helps strengthen market positioning and support long-term growth through our channel partner program.</>,
+      <>Gary Eisenberger joins ReadyAI as a Strategic Partnership and Alliance advisor. His role helps strengthen market positioning and support long-term growth through our channel partner program.</>,
       <>He previously led and has served as CEO in technology and channel organizations. His focus is building scalable partner ecosystems and executive relationships in several different verticals, formalizing alliance frameworks, and translating strategy into measurable business outcomes.</>,
     ],
   },

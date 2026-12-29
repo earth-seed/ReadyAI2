@@ -18,7 +18,7 @@ export const OCBJ_DETAIL_PATH = `/announcements/${OCBJ_SLUG}`;
 export const OCBJ_TITLE = "CEO Carol Eastman Featured in OCBJ's 2026 Women in Business Issue";
 
 export const OCBJ_SUMMARY =
-  "ReadyAI.dev CEO Carol Eastman has been named to the Orange County Business Journal's prestigious 2026 Women in Business issue — a recognition reserved for Southern California's most exceptional women in business. A proven technology executive with two successful company exits, Carol brings rare depth, credibility, and vision to the enterprise AI space. This honor reflects the caliber of leadership driving ReadyAI forward.";
+  "ReadyAI CEO Carol Eastman has been named to the Orange County Business Journal's prestigious 2026 Women in Business issue — a recognition reserved for Southern California's most exceptional women in business. A proven technology executive with two successful company exits, Carol brings rare depth, credibility, and vision to the enterprise AI space. This honor reflects the caliber of leadership driving ReadyAI forward.";
 
 export const OCBJ_IMAGE = "/assets/images/carol-eastman.png";
 export const OCBJ_DATE = "2026-08-17";

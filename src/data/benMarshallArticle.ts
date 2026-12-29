@@ -11,17 +11,17 @@ export const BEN_MARSHALL_ARTICLE_HTML = `
 <p class="font-sans text-gray-700 leading-relaxed mb-4">Across most organizations, AI adoption has already occurred without a formal strategy. Employees independently adopt AI tools such as ChatGPT, Claude, Perplexity, Gemini, and others to increase productivity. These purchases often occur on personal accounts or through expense reports, creating fragmented, invisible spend.</p>
 <p class="font-sans text-gray-700 leading-relaxed mb-4">When aggregated, this behavior results in four to five AI subscriptions per employee, with monthly costs routinely exceeding $100 per user. Despite the spend, organizations retain no centralized visibility, no cost leverage, and no governance.</p>
 
-<h3 class="font-sans text-lg font-semibold text-primary mt-6 mb-2">ReadyAI.dev Cost Reframe</h3>
-<p class="font-sans text-gray-700 leading-relaxed mb-4">As a consulting partner and expert in AI leadership, ReadyAI.dev changes the cost model for enterprise AI usage. Instead of paying for and managing multiple AI subscriptions per employee.</p>
-<p class="font-sans text-gray-700 leading-relaxed mb-4">Delivered through a globally recognized, multi‑billion‑dollar cybersecurity platform partner, ReadyAI.dev provides access to multiple leading AI engines through a single enterprise subscription. This replaces fragmented AI spend with a predictable, centralized cost structure.</p>
+<h3 class="font-sans text-lg font-semibold text-primary mt-6 mb-2">ReadyAI Cost Reframe</h3>
+<p class="font-sans text-gray-700 leading-relaxed mb-4">As a consulting partner and expert in AI leadership, ReadyAI changes the cost model for enterprise AI usage. Instead of paying for and managing multiple AI subscriptions per employee.</p>
+<p class="font-sans text-gray-700 leading-relaxed mb-4">Delivered through a globally recognized, multi‑billion‑dollar cybersecurity platform partner, ReadyAI provides access to multiple leading AI engines through a single enterprise subscription. This replaces fragmented AI spend with a predictable, centralized cost structure.</p>
 
-<h3 class="font-sans text-lg font-semibold text-primary mt-6 mb-2">AI Cost Comparison: Current State vs ReadyAI.dev</h3>
+<h3 class="font-sans text-lg font-semibold text-primary mt-6 mb-2">AI Cost Comparison: Current State vs ReadyAI</h3>
 <table class="w-full border-collapse border border-gray-200 my-6 font-sans text-sm">
   <thead>
     <tr class="bg-gray-100">
       <th class="border border-gray-200 p-3 text-left font-semibold text-primary">Category</th>
       <th class="border border-gray-200 p-3 text-left font-semibold text-primary">Typical Current State</th>
-      <th class="border border-gray-200 p-3 text-left font-semibold text-primary">With ReadyAI.dev</th>
+      <th class="border border-gray-200 p-3 text-left font-semibold text-primary">With ReadyAI</th>
     </tr>
   </thead>
   <tbody>
@@ -53,7 +53,7 @@ export const BEN_MARSHALL_ARTICLE_HTML = `
 <p class="font-sans text-gray-700 leading-relaxed mb-4">Without centralized oversight, internal AI usage quickly becomes fragmented across teams and departments. IT and leadership lack visibility into which tools are used, how frequently they are accessed, and what types of work they support.</p>
 
 <h3 class="font-sans text-lg font-semibold text-primary mt-6 mb-2">Control Restored</h3>
-<p class="font-sans text-gray-700 leading-relaxed mb-4">Through a strategic alliance with a globally recognized, multi‑billion‑dollar cybersecurity leader, ReadyAI.dev provides centralized visibility into internal AI usage across the organization. Access policies, usage monitoring, and auditability are applied consistently across all AI activity.</p>
+<p class="font-sans text-gray-700 leading-relaxed mb-4">Through a strategic alliance with a globally recognized, multi‑billion‑dollar cybersecurity leader, ReadyAI provides centralized visibility into internal AI usage across the organization. Access policies, usage monitoring, and auditability are applied consistently across all AI activity.</p>
 <p class="font-sans text-gray-700 leading-relaxed mb-4">This transforms AI from unmanaged experimentation into a governed enterprise capability.</p>
 
 <h2 class="font-heading text-xl md:text-2xl font-normal text-primary mt-8 mb-3">5. Risk Mitigation and Intellectual Property Protection</h2>
@@ -66,7 +66,7 @@ export const BEN_MARSHALL_ARTICLE_HTML = `
 
 <h2 class="font-heading text-xl md:text-2xl font-normal text-primary mt-8 mb-3">Core Enterprise Positioning Statement</h2>
 <p class="font-sans text-gray-700 leading-relaxed mb-4">Organizations are already investing heavily in AI, often without realizing it. Employees independently adopt AI tools to improve productivity, resulting in fragmented spend and unmanaged risk.</p>
-<p class="font-sans text-gray-700 leading-relaxed mb-4">At ReadyAI.dev, working alongside our enterprise platform partner, we simplify this reality by replacing multiple AI subscriptions with a single enterprise platform. Teams gain access to multiple leading AI models through one secure interface, while leadership gains cost predictability and control.</p>
+<p class="font-sans text-gray-700 leading-relaxed mb-4">At ReadyAI, working alongside our enterprise platform partner, we simplify this reality by replacing multiple AI subscriptions with a single enterprise platform. Teams gain access to multiple leading AI models through one secure interface, while leadership gains cost predictability and control.</p>
 `.trim();
 
 export const BEN_MARSHALL_ATTRIBUTION = 'Ben Marshall, Founder & CEO, The IT Strategists';

@@ -27,9 +27,9 @@ function getThumbnailUrl(video: Video): string {
 const MANUAL_VIDEOS: Video[] = [
   {
     id: "carol-eastman-radian-compliance-podcast",
-    title: "Carol Eastman – CEO & Founder @ ReadyAI.dev | The Radian Compliance Podcast",
+    title: "Carol Eastman – CEO & Founder @ ReadyAI | The Radian Compliance Podcast",
     description:
-      "In this episode of the Radian Compliance Podcast, Carol Eastman, CEO & Founder of ReadyAI.dev, discusses how organizations can adopt AI securely, responsibly, and with the right governance in place. Carol shares her perspective on shadow AI, why businesses should treat AI as an enterprise capability rather than a collection of individual tools, and how to move from AI experimentation to a structured strategy that delivers measurable business value—without letting governance slow innovation.",
+      "In this episode of the Radian Compliance Podcast, Carol Eastman, CEO & Founder of ReadyAI, discusses how organizations can adopt AI securely, responsibly, and with the right governance in place. Carol shares her perspective on shadow AI, why businesses should treat AI as an enterprise capability rather than a collection of individual tools, and how to move from AI experimentation to a structured strategy that delivers measurable business value—without letting governance slow innovation.",
     youtubeId: "aPXMGHkvYoU",
     publishedDate: "2026-08-18",
     category: "guest",
@@ -38,7 +38,7 @@ const MANUAL_VIDEOS: Video[] = [
     id: "culture-eats-strategy-for-breakfast-carol-eastman-ashwin-rangan",
     title: "Culture Eats Strategy for Breakfast with Carol Eastman and Ashwin Rangan",
     description:
-      "Carol Eastman hosts Ashwin Rangan, Former CIO of BofA, Walmart, Rockwell and Executive Board Member of ReadyAI.dev. They discuss why \"Culture Eats Strategy for Breakfast every time\" and how CEOs can leverage Ash's insights on their AI journey.",
+      "Carol Eastman hosts Ashwin Rangan, Former CIO of BofA, Walmart, Rockwell and Executive Board Member of ReadyAI. They discuss why \"Culture Eats Strategy for Breakfast every time\" and how CEOs can leverage Ash's insights on their AI journey.",
     youtubeId: "Dj4LZLGuUlI",
     publishedDate: "2026-10-15",
     category: "3am",
@@ -55,9 +55,9 @@ const MANUAL_VIDEOS: Video[] = [
   },
   {
     id: "explore-readyai-dev",
-    title: "Explore ReadyAI.dev",
+    title: "Explore ReadyAI",
     description:
-      "Explore how ReadyAI.dev's Strategic Partners' platform uniquely supports internal AI adoption with the option of intelligent model selection tailored to each task. Benefit from built-in message sanitization and redaction to protect sensitive data in a secure environment. Leverage pre-built agents requiring no coding expertise and integrate seamlessly with thousands of software applications via APIs—all governed within a robust, enterprise-grade platform. Discover the future of AI adoption designed for control, compliance, and scalability.",
+      "Explore how ReadyAI's Strategic Partners' platform uniquely supports internal AI adoption with the option of intelligent model selection tailored to each task. Benefit from built-in message sanitization and redaction to protect sensitive data in a secure environment. Leverage pre-built agents requiring no coding expertise and integrate seamlessly with thousands of software applications via APIs—all governed within a robust, enterprise-grade platform. Discover the future of AI adoption designed for control, compliance, and scalability.",
     youtubeId: "Wo7LUYJqwyQ",
     publishedDate: "2026-05-21",
     category: "demos",
