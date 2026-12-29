@@ -219,7 +219,7 @@ const IndustryPage: React.FC = () => {
                         In a highly regulated environment where trust is non-negotiable, AI must not only be powerful but also governed, auditable, and compliant from its foundation.
                       </p>
                       <p className="font-sans text-base text-primary-light leading-relaxed">
-                        The ReadyAI.dev platform provides a <strong className="text-primary">secure, governed AI framework</strong> that enables banks, insurers, and fintech organizations to deploy advanced AI responsibly. It unifies innovation and compliance — supporting faster transformation, stronger risk management, and enhanced customer experiences.
+                        The ReadyAI platform provides a <strong className="text-primary">secure, governed AI framework</strong> that enables banks, insurers, and fintech organizations to deploy advanced AI responsibly. It unifies innovation and compliance — supporting faster transformation, stronger risk management, and enhanced customer experiences.
                       </p>
                       <p className="font-sans text-base text-primary-light leading-relaxed">
                         Every workflow — from fraud detection to customer service — operates within a transparent, compliant structure aligned with <strong className="text-primary">SOC 2, ISO 27001</strong>, and global financial-data standards.
@@ -237,17 +237,17 @@ const IndustryPage: React.FC = () => {
                     <h3 className="font-heading text-2xl sm:text-3xl md:text-4xl font-normal text-primary">Transforming Financial Services with Responsible AI</h3>
                   </div>
                   <p className="font-sans text-base text-primary-light leading-relaxed">
-                    ReadyAI.dev allows financial enterprises to modernize safely — automating document processing, assessing credit risk, and managing compliance without sacrificing control. Our platform provides leaders with full visibility, auditability, and accountability across every model and decision.
+                    ReadyAI allows financial enterprises to modernize safely — automating document processing, assessing credit risk, and managing compliance without sacrificing control. Our platform provides leaders with full visibility, auditability, and accountability across every model and decision.
                   </p>
                 </div>
 
-                {/* Why Financial Leaders Choose ReadyAI.dev */}
+                {/* Why Financial Leaders Choose ReadyAI */}
                 <div className="bg-gradient-to-br from-accent2-lightest to-white rounded-2xl p-8 md:p-12 border border-gray-100">
                   <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-8">
                     <div className="w-16 h-16 sm:w-14 sm:h-14 flex-shrink-0 bg-gradient-to-br from-accent to-accent-dark rounded-full flex items-center justify-center shadow-lg">
                       <TrendingUp className="w-8 h-8 sm:w-7 sm:h-7 text-white" />
                     </div>
-                    <h3 className="font-heading text-2xl sm:text-3xl md:text-4xl font-normal text-primary">Why Financial Leaders Choose ReadyAI.dev</h3>
+                    <h3 className="font-heading text-2xl sm:text-3xl md:text-4xl font-normal text-primary">Why Financial Leaders Choose ReadyAI</h3>
                   </div>
                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                     <div className="bg-white rounded-xl p-6 border border-gray-100 hover:border-accent/30 transition-all duration-300 hover:shadow-lg">

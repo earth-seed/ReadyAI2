@@ -46,14 +46,14 @@ const faqCategories: FAQCategory[] = [
     faqs: [
       {
         question:
-          "How does the enterprise AI platform, built by our Global Partner, benefit your organization, and what is ReadyAI.dev's role?",
+          "How does the enterprise AI platform, built by our Global Partner, benefit your organization, and what is ReadyAI's role?",
         answer:
-          "An enterprise-grade AI platform provides organizations with a secure, governed environment for internal AI usage across teams and use cases.\n\nThrough the platform, enterprises can access multiple large language models within a single environment, gain visibility into internal AI usage and spend, and apply governance controls that support compliance and oversight requirements.\n\nReadyAI.dev supports leadership teams, with consulting services in adopting and applying these platform capabilities effectively, giving CIOs and AI leaders clear insight into how internal AI is being used across the organization.",
+          "An enterprise-grade AI platform provides organizations with a secure, governed environment for internal AI usage across teams and use cases.\n\nThrough the platform, enterprises can access multiple large language models within a single environment, gain visibility into internal AI usage and spend, and apply governance controls that support compliance and oversight requirements.\n\nReadyAI supports leadership teams, with consulting services in adopting and applying these platform capabilities effectively, giving CIOs and AI leaders clear insight into how internal AI is being used across the organization.",
       },
       {
-        question: 'What makes ReadyAI.dev different from traditional AI consulting firms?',
+        question: 'What makes ReadyAI different from traditional AI consulting firms?',
         answer:
-          "Many AI consulting firms lead with workshops, roadmaps, and bespoke projects that often result in recommendations rather than durable structure.\n\nReadyAI.dev operates as a platform partner, not a traditional consulting firm.\n\nWe help enterprises access a proven enterprise AI platform designed for secure, governed internal AI adoption, while supporting leadership teams in applying platform capabilities responsibly and consistently.\n\nThe focus is on clarity, governance, and sustainable internal AI adoption, not on building custom solutions or operating AI systems on a customer's behalf.\n\nOrganizations work with ReadyAI.dev to move beyond advisory output and establish a structured, enterprise-ready foundation for internal AI.",
+          "Many AI consulting firms lead with workshops, roadmaps, and bespoke projects that often result in recommendations rather than durable structure.\n\nReadyAI operates as a platform partner, not a traditional consulting firm.\n\nWe help enterprises access a proven enterprise AI platform designed for secure, governed internal AI adoption, while supporting leadership teams in applying platform capabilities responsibly and consistently.\n\nThe focus is on clarity, governance, and sustainable internal AI adoption, not on building custom solutions or operating AI systems on a customer's behalf.\n\nOrganizations work with ReadyAI to move beyond advisory output and establish a structured, enterprise-ready foundation for internal AI.",
       },
       {
         question: 'How does the platform simplify LLM access and management?',
@@ -85,7 +85,7 @@ const faqCategories: FAQCategory[] = [
       {
         question: 'What\'s included in your AI Strategy Consulting?',
         answer:
-          "ReadyAI.dev supports organizations across the full lifecycle of internal AI adoption by enabling access to a proven enterprise AI platform and helping leadership teams apply it effectively.\n\nThis includes support for early-stage strategy and pilot definition, platform onboarding, and alignment across leadership, risk, and compliance functions to ensure internal AI adoption remains structured, governed, and scalable.\n\nReadyAI.dev focuses on platform-led adoption. The emphasis is on clarity, governance, and continuity, ensuring organizations can move from planning to rollout using a consistent enterprise AI foundation.",
+          "ReadyAI supports organizations across the full lifecycle of internal AI adoption by enabling access to a proven enterprise AI platform and helping leadership teams apply it effectively.\n\nThis includes support for early-stage strategy and pilot definition, platform onboarding, and alignment across leadership, risk, and compliance functions to ensure internal AI adoption remains structured, governed, and scalable.\n\nReadyAI focuses on platform-led adoption. The emphasis is on clarity, governance, and continuity, ensuring organizations can move from planning to rollout using a consistent enterprise AI foundation.",
       },
     ],
   },
@@ -313,7 +313,7 @@ const FaqPage: React.FC = () => {
             Still have questions?
           </h3>
           <p className="font-sans text-white/90 mb-6 max-w-2xl mx-auto">
-            We'd love to help. Reach out to see how ReadyAI.dev can help you unify, govern, and scale AI across your enterprise.
+            We'd love to help. Reach out to see how ReadyAI can help you unify, govern, and scale AI across your enterprise.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <CalendlyBtn

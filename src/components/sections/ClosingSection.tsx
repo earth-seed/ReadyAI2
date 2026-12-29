@@ -23,7 +23,7 @@ const ClosingSection: React.FC = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="font-sans text-gray-900 text-lg md:text-xl leading-relaxed font-semibold"
           >
-            ReadyAI.dev gives you that framework — <span className="text-accent">one secure platform</span> for every model, every department, and every outcome.
+            ReadyAI gives you that framework — <span className="text-accent">one secure platform</span> for every model, every department, and every outcome.
           </motion.p>
         </div>
       </section>

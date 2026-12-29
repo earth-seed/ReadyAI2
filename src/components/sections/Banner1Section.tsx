@@ -43,7 +43,7 @@ const Banner1Section = () => {
             </p>
             
             <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal text-primary mb-4 sm:mb-6">
-              Why Enterprises Work With <span className="text-accent">ReadyAI.dev</span>
+              Why Enterprises Work With <span className="text-accent">ReadyAI</span>
             </h2>
             <div className="max-w-5xl mx-auto px-2 sm:px-4 space-y-3 sm:space-y-4">
               <p className="font-sans text-base text-gray-700 leading-relaxed text-center">
@@ -153,7 +153,7 @@ const Banner1Section = () => {
           {/* Closing Statement */}
           <div className="text-center max-w-4xl mx-auto">
             <p className="font-sans text-gray-700 text-lg md:text-xl leading-relaxed font-light">
-              Enterprises access a governed internal AI foundation through a proven enterprise AI platform, with ReadyAI.dev supporting leadership teams in applying it consistently across the organization.
+              Enterprises access a governed internal AI foundation through a proven enterprise AI platform, with ReadyAI supporting leadership teams in applying it consistently across the organization.
             </p>
           </div>
         </div>

@@ -49,7 +49,7 @@ const platformFeatures = [
   {
     id: 'compliance-framework',
     name: 'Compliance Framework',
-    description: 'Govern AI at scale with built-in controls for data residency, retention, and access. ReadyAI.dev ensures your operations meet enterprise and regulatory standards automatically.',
+    description: 'Govern AI at scale with built-in controls for data residency, retention, and access. ReadyAI ensures your operations meet enterprise and regulatory standards automatically.',
     icon: Lock
   },
   {
@@ -122,7 +122,7 @@ const SolutionsPage: React.FC = () => {
                 </p>
                 
                 <p className="font-sans text-base md:text-lg text-white/90 leading-relaxed max-w-3xl">
-                  ReadyAI.dev supports leadership teams in adopting and applying these capabilities responsibly across internal AI use, without compromising governance or control.
+                  ReadyAI supports leadership teams in adopting and applying these capabilities responsibly across internal AI use, without compromising governance or control.
                 </p>
                 
               </div>
@@ -142,7 +142,7 @@ const SolutionsPage: React.FC = () => {
                       An enterprise AI platform brings internal AI usage into a structured, governed environment.
                     </p>
                     <p className="font-sans text-base text-primary-light leading-relaxed">
-                      ReadyAI.dev supports leadership teams in applying governance expectations consistently across the organization.
+                      ReadyAI supports leadership teams in applying governance expectations consistently across the organization.
                     </p>
                   </div>
                 </div>
@@ -376,7 +376,7 @@ const SolutionsPage: React.FC = () => {
                   Accelerate your AI adoption with expert-led guidance.
                 </p>
                 <p className="font-sans text-base text-primary-light max-w-4xl mx-auto leading-relaxed">
-                  Our professional services help you implement, scale, and manage your AI ecosystem within the ReadyAI.dev framework — ensuring a smooth, compliant journey from pilot to full deployment.
+                  Our professional services help you implement, scale, and manage your AI ecosystem within the ReadyAI framework — ensuring a smooth, compliant journey from pilot to full deployment.
                 </p>
               </div>
 
@@ -398,7 +398,7 @@ const SolutionsPage: React.FC = () => {
                 <div className="bg-white rounded-2xl p-8 border border-gray-100 hover:border-accent/30 hover:shadow-lg transition-all duration-300">
                   <h3 className="font-heading text-lg font-normal text-primary mb-4 pb-4 border-b border-gray-100">Implementation Services</h3>
                   <p className="font-sans text-base text-primary-light leading-relaxed">
-                    Integrate ReadyAI.dev with your existing tools, data pipelines, and cloud infrastructure to streamline your workflow.
+                    Integrate ReadyAI with your existing tools, data pipelines, and cloud infrastructure to streamline your workflow.
                   </p>
                 </div>
 
@@ -532,7 +532,7 @@ const SolutionsPage: React.FC = () => {
               <div className="bg-accent2-lightest rounded-2xl p-8 md:p-10 border border-gray-200 shadow-sm">
                 <div className="text-center">
                   <p className="font-sans text-base text-primary-light leading-relaxed mb-6 max-w-3xl mx-auto">
-                    ReadyAI.dev embeds governance into every layer of AI operations — from user permissions to data retention. Our platform ensures your enterprise can innovate with confidence while maintaining transparency, accountability, and trust.
+                    ReadyAI embeds governance into every layer of AI operations — from user permissions to data retention. Our platform ensures your enterprise can innovate with confidence while maintaining transparency, accountability, and trust.
                   </p>
                   <a
                     href="/solutions/security"

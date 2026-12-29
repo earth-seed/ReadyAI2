@@ -39,7 +39,7 @@ const TermsOfService: React.FC = () => {
                 Introduction
               </h2>
               <p className="font-sans text-lg text-gray-700 leading-relaxed">
-                Welcome to ReadyAI.dev. We provide consulting services enabling secure and controlled internal access to leading large language models (LLMs) and low‑code/no‑code autonomous AI agents within an enterprise-grade artificial intelligence framework. As an authorized AI consulting partner to a globally recognized cybersecurity platform, ReadyAI.dev supports organizations in managing AI technologies responsibly and securely. By accessing or using our website and services, users agree to comply with all applicable terms, conditions, and policies established to maintain the highest standards of security, confidentiality, and operational integrity.
+                Welcome to ReadyAI. We provide consulting services enabling secure and controlled internal access to leading large language models (LLMs) and low‑code/no‑code autonomous AI agents within an enterprise-grade artificial intelligence framework. As an authorized AI consulting partner to a globally recognized cybersecurity platform, ReadyAI supports organizations in managing AI technologies responsibly and securely. By accessing or using our website and services, users agree to comply with all applicable terms, conditions, and policies established to maintain the highest standards of security, confidentiality, and operational integrity.
               </p>
               <p className="font-sans text-lg text-gray-700 leading-relaxed mt-4">
                 By accessing or using our website, you agree to be bound by these Terms of Service (&quot;Terms&quot;). Please read them carefully.
@@ -55,7 +55,7 @@ const TermsOfService: React.FC = () => {
                 <ul className="space-y-3">
                   <li className="flex items-start gap-3">
                     <Check className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
-                    <span className="font-sans text-gray-700"><strong className="text-primary">Website:</strong> Refers to ReadyAI.dev including all its subdomains and related services.</span>
+                    <span className="font-sans text-gray-700"><strong className="text-primary">Website:</strong> Refers to ReadyAI including all its subdomains and related services.</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <Check className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
